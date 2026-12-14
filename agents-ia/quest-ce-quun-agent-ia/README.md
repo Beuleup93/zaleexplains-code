@@ -51,9 +51,14 @@ Pour brancher un vrai modèle, **Hugging Face**, **Groq** ou **Mistral** (trois 
 
 1. copiez `.env.example` en `.env` ;
 2. renseignez `LLM_PROVIDER` (`huggingface`, `groq` ou `mistral`) et la clé correspondante (`HUGGINGFACEHUB_API_TOKEN`, `GROQ_API_KEY` ou `MISTRAL_API_KEY`) ;
-3. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
+3. **vérifiez quels modèles votre compte peut appeler** (la liste dépend de votre compte et des fournisseurs activés) :
+   ```bash
+   python run.py --models          # PowerShell : $env:LLM_PROVIDER="huggingface"; python run.py --models
+   ```
+   puis mettez le modèle choisi dans `HUGGINGFACE_MODEL`, `GROQ_MODEL` ou `MISTRAL_MODEL` (le nom seul : `GROQ_MODEL=openai/gpt-oss-120b`). Sur Hugging Face, activez d'abord au moins un fournisseur sur <https://huggingface.co/settings/inference-providers> ;
+4. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
 
-Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Chaque fournisseur a un **modèle par défaut** (`mistral-large-latest`, `deepseek-ai/DeepSeek-R1`, `openai/gpt-oss-120b`), modifiable avec `MISTRAL_MODEL`, `HUGGINGFACE_MODEL` ou `GROQ_MODEL`. Le modèle **doit gérer l'appel d'outils** : les modèles « raisonneurs » comme DeepSeek-R1 y sont parfois peu fiables, et un petit modèle (8 milliards de paramètres) se trompe plus souvent sur les enchaînements. **Votre compte n'a pas forcément accès à tous les modèles** (certains sont réservés à des offres payantes) : `python run.py --models` liste ceux que le fournisseur de `LLM_PROVIDER` vous autorise. Comparer les modèles avec `python run.py --eval` est précisément l'intérêt du jeu d'évaluation. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
+Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Chaque fournisseur a un **modèle par défaut** (`mistral-large-latest`, `zai-org/GLM-4.6`, `openai/gpt-oss-120b`), modifiable avec `MISTRAL_MODEL`, `HUGGINGFACE_MODEL` ou `GROQ_MODEL`. Le modèle **doit gérer l'appel d'outils** : les modèles « raisonneurs » comme DeepSeek-R1 y sont parfois peu fiables, et un petit modèle (8 milliards de paramètres) se trompe plus souvent sur les enchaînements. **Votre compte n'a pas forcément accès à tous les modèles** (certains sont réservés à des offres payantes) : `python run.py --models` liste ceux que le fournisseur de `LLM_PROVIDER` vous autorise. Comparer les modèles avec `python run.py --eval` est précisément l'intérêt du jeu d'évaluation. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
 
 ## Par où commencer la lecture
 

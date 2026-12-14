@@ -47,7 +47,7 @@ class ScriptedLLM:
 # Pour chacun : l'adresse de l'API, la variable de la clé, la variable du modèle et le modèle par défaut.
 PROVIDERS = {
     "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN",
-                    "model_env": "HUGGINGFACE_MODEL", "default_model": "deepseek-ai/DeepSeek-R1"},
+                    "model_env": "HUGGINGFACE_MODEL", "default_model": "zai-org/GLM-4.6"},
     "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
              "model_env": "GROQ_MODEL", "default_model": "openai/gpt-oss-120b"},
     "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY",

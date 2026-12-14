@@ -49,7 +49,7 @@ def test_fournisseurs_et_configuration(monkeypatch):
     monkeypatch.setenv("HUGGINGFACEHUB_API_TOKEN", "hf_x")
     llm = OpenAICompatibleLLM(provider="huggingface")
     assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x"
-    assert llm.model == "deepseek-ai/DeepSeek-R1"  # modèle par défaut du fournisseur
+    assert llm.model == "zai-org/GLM-4.6"  # modèle par défaut du fournisseur
 
     monkeypatch.setenv("HUGGINGFACE_MODEL", "un/modele")  # surcharge par .env
     assert OpenAICompatibleLLM(provider="huggingface").model == "un/modele"
