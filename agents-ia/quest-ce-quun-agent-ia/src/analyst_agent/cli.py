@@ -17,7 +17,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="analyst_agent", description=__doc__)
     parser.add_argument("question", nargs="?", help="la question à poser")
     parser.add_argument("--live", action="store_true",
-                        help="utilise un vrai modèle (Hugging Face ou Grok, configuré dans le fichier .env)")
+                        help="utilise un vrai modèle (Hugging Face ou Groq, configuré dans le fichier .env)")
     parser.add_argument("--eval", action="store_true", help="lance le jeu d'évaluation (modèle scripté)")
     parser.add_argument("--db", default="data/demo.sqlite", help="chemin de la base de démonstration")
     args = parser.parse_args(argv)

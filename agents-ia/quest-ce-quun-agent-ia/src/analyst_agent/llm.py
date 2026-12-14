@@ -43,17 +43,17 @@ class ScriptedLLM:
 
 # Les deux fournisseurs utilisés ici exposent une API compatible « chat completions » avec appel d'outils.
 PROVIDERS = {
-    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HF_TOKEN"},
-    "grok": {"base_url": "https://api.x.ai/v1", "key_env": "XAI_API_KEY"},
+    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN"},
+    "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY"},
 }
 
 
 class OpenAICompatibleLLM:
-    """Un vrai modèle (Hugging Face ou Grok), via une API « chat completions » avec appel d'outils.
+    """Un vrai modèle (Hugging Face ou Groq), via une API « chat completions » avec appel d'outils.
 
     Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
-      LLM_PROVIDER = huggingface | grok
-      HF_TOKEN ou XAI_API_KEY = votre clé
+      LLM_PROVIDER = huggingface | groq
+      HUGGINGFACEHUB_API_TOKEN ou GROQ_API_KEY = votre clé
       LLM_MODEL = identifiant du modèle (il doit gérer l'appel d'outils)
     """
 
