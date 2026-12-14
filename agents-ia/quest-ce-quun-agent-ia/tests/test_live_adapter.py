@@ -75,3 +75,16 @@ def test_la_reflexion_think_est_retiree(monkeypatch):
     opener, _ = fake_urlopen({"content": "<think>je réfléchis…\nplusieurs lignes</think>\nLa réponse est 42."})
     monkeypatch.setattr("urllib.request.urlopen", opener)
     assert make()([{"role": "user", "content": "q"}], [])["content"] == "La réponse est 42."
+
+
+def test_erreur_http_expliquee(monkeypatch):
+    import urllib.error
+
+    import pytest
+
+    def refuse(request, timeout):
+        raise urllib.error.HTTPError(request.full_url, 400, "Bad Request", {}, io.BytesIO(b'{"error": "model does not support tools"}'))
+
+    monkeypatch.setattr("urllib.request.urlopen", refuse)
+    with pytest.raises(RuntimeError, match="HTTP 400.*does not support tools"):
+        make()([{"role": "user", "content": "q"}], [])

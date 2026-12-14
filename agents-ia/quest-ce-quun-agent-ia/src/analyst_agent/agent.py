@@ -38,7 +38,14 @@ def _short(exc: ValidationError) -> str:
     return "; ".join(f"{'.'.join(str(x) for x in e['loc'])} : {e['msg']}" for e in exc.errors())
 
 
-def run_agent(goal: str, call_llm: LLM, tools: dict[str, Callable[..., Any]], max_steps: int = 8) -> AgentResult:
+def run_agent(
+    goal: str,
+    call_llm: LLM,
+    tools: dict[str, Callable[..., Any]],
+    max_steps: int = 8,
+    on_step: Callable[[TraceEntry], None] | None = None,
+) -> AgentResult:
+    """`on_step` est appelée après chaque outil : c'est ce qui permet à une interface d'afficher la progression en direct."""
     history: list[dict[str, Any]] = [{"role": "user", "content": goal}]
     trace: list[TraceEntry] = []
 
@@ -64,8 +71,11 @@ def run_agent(goal: str, call_llm: LLM, tools: dict[str, Callable[..., Any]], ma
                 output, ok = f"erreur : arguments invalides ({_short(exc)})", False
 
         # garde-fou 4 : le journal. Sans lui, impossible de comprendre ce qui s'est passé.
-        trace.append(TraceEntry(step=step, tool=name, arguments=args, ok=ok, output=output,
-                                ms=round((time.perf_counter() - started) * 1000, 1)))
+        entry = TraceEntry(step=step, tool=name, arguments=args, ok=ok, output=output,
+                           ms=round((time.perf_counter() - started) * 1000, 1))
+        trace.append(entry)
+        if on_step:
+            on_step(entry)
         history.append({"role": "assistant", "tool": name, "arguments": args})
         history.append({"role": "tool", "tool": name, "content": output})
 

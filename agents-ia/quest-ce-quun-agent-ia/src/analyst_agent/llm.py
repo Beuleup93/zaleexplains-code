@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 from typing import Any, Callable
 
@@ -73,6 +74,7 @@ class OpenAICompatibleLLM:
         if provider not in PROVIDERS:
             raise ValueError(f"fournisseur inconnu : {provider!r} (choix : {', '.join(PROVIDERS)})")
         conf = PROVIDERS[provider]
+        self.provider = provider
         self.base_url = conf["base_url"]
         self.api_key = api_key or os.environ.get(conf["key_env"], "")
         self.model = model or os.environ.get(conf["model_env"]) or conf["default_model"]
@@ -107,8 +109,13 @@ class OpenAICompatibleLLM:
             data=json.dumps(payload).encode(),
             headers={"Content-Type": "application/json", "Authorization": f"Bearer {self.api_key}"},
         )
-        with urllib.request.urlopen(request, timeout=60) as response:
-            message = json.load(response)["choices"][0]["message"]
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                message = json.load(response)["choices"][0]["message"]
+        except urllib.error.HTTPError as exc:
+            # Le corps de la réponse dit POURQUOI (modèle inconnu, outils non gérés, quota…) : on le remonte.
+            detail = exc.read().decode("utf-8", "replace")[:300] if exc.fp else ""
+            raise RuntimeError(f"{self.provider} a répondu HTTP {exc.code} pour le modèle « {self.model} » : {detail}") from exc
         calls = message.get("tool_calls") or []
         if calls:  # on traite un appel d'outil à la fois, pour garder la boucle lisible
             fn = calls[0]["function"]

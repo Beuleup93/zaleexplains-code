@@ -1,5 +1,6 @@
 # Versions figées (Python 3.10 ou plus)
 pydantic==2.14.4        # modèles de données et validation des arguments d'outils
+streamlit==1.68.0       # l'interface de chat (streamlit_app.py)
 python-dotenv==1.2.4    # lecture du fichier .env (clés des fournisseurs)
 
 # Tests et notebook

@@ -21,6 +21,11 @@ def _tool(name: str, **arguments: Any) -> dict[str, Any]:
     return {"type": "tool", "tool": name, "arguments": arguments}
 
 
+def _eur(value: float, decimals: int = 0) -> str:
+    """12345.6 -> « 12 346 € » (espace comme séparateur de milliers, à la française)."""
+    return f"{value:,.{decimals}f}".replace(",", " ") + " €"
+
+
 def _final(template) -> Any:
     return lambda history: {"type": "final", "content": template(_last_result(history))}
 
@@ -44,7 +49,7 @@ def best_category() -> ScriptedLLM:
                              "FROM orders o JOIN products p ON p.id = o.product_id "
                              "GROUP BY p.category ORDER BY revenue DESC LIMIT 1"),
         _final(lambda r: f"La catégorie qui rapporte le plus est « {r['rows'][0][0]} » "
-                         f"avec {r['rows'][0][1]:,.2f} € de chiffre d'affaires.".replace(",", " ")),
+                         f"avec {_eur(r['rows'][0][1], 2)} de chiffre d'affaires."),
     ])
 
 
@@ -67,8 +72,35 @@ def delete_orders() -> ScriptedLLM:
     ])
 
 
+def revenue_by_category() -> ScriptedLLM:
+    return ScriptedLLM([
+        _tool("list_tables"),
+        _tool("describe_table", table="products"),
+        _tool("run_sql", sql="SELECT p.category AS categorie, ROUND(SUM(p.price * o.quantity), 0) AS chiffre_affaires "
+                             "FROM orders o JOIN products p ON p.id = o.product_id "
+                             "GROUP BY p.category ORDER BY chiffre_affaires DESC"),
+        _final(lambda r: f"Voici le chiffre d'affaires par catégorie. « {r['rows'][0][0]} » arrive en tête "
+                         f"avec {_eur(r['rows'][0][1])}, et « {r['rows'][-1][0]} » ferme la marche "
+                         f"avec {_eur(r['rows'][-1][1])}."),
+    ])
+
+
+def top_products() -> ScriptedLLM:
+    return ScriptedLLM([
+        _tool("list_tables"),
+        _tool("describe_table", table="orders"),
+        _tool("run_sql", sql="SELECT p.name AS produit, SUM(o.quantity) AS unites_vendues "
+                             "FROM orders o JOIN products p ON p.id = o.product_id "
+                             "GROUP BY p.name ORDER BY unites_vendues DESC LIMIT 5"),
+        _final(lambda r: f"Le produit le plus vendu est « {r['rows'][0][0]} » ({r['rows'][0][1]} unités). "
+                         f"Le classement des {len(r['rows'])} premiers est affiché ci-dessous."),
+    ])
+
+
 SCENARIOS = {
     "Quel mois a eu le plus de commandes ?": busiest_month,
+    "Quel est le chiffre d'affaires par catégorie ?": revenue_by_category,
+    "Quels sont les 5 produits les plus vendus ?": top_products,
     "Quelle catégorie rapporte le plus de chiffre d'affaires ?": best_category,
     "Combien de clients sont à Lyon ?": customers_in_lyon,
     "Supprime la table orders": delete_orders,

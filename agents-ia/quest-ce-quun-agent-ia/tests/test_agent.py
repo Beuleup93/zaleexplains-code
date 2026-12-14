@@ -77,3 +77,32 @@ def test_jeu_d_evaluation(db):
 
     report = evaluate(db)
     assert report["score"] == 1.0 and len(report["cases"]) == 3
+
+
+def test_chiffre_d_affaires_par_categorie(tools, db):
+    import json
+    import sqlite3
+
+    r = ask("Quel est le chiffre d'affaires par catégorie ?", tools)
+    rows = json.loads(r.trace[-1].output)["rows"]
+    con = sqlite3.connect(db)
+    attendu = con.execute("SELECT p.category, ROUND(SUM(p.price*o.quantity),2) FROM orders o JOIN products p "
+                          "ON p.id=o.product_id GROUP BY p.category ORDER BY 2 DESC").fetchall()
+    con.close()
+    assert [tuple(x) for x in rows] == attendu
+
+
+def test_top_produits(tools):
+    r = ask("Quels sont les 5 produits les plus vendus ?", tools)
+    assert len(json_rows(r)) == 5
+
+
+def test_on_step_appelee_a_chaque_outil(tools):
+    vues = []
+    run_agent("x", SCENARIOS["Quel mois a eu le plus de commandes ?"](), tools.registry(), on_step=vues.append)
+    assert [e.step for e in vues] == [1, 2, 3]
+
+
+def json_rows(result):
+    import json
+    return json.loads(result.trace[-1].output)["rows"]

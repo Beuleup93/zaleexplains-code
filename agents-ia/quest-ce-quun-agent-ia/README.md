@@ -18,8 +18,22 @@ pip install -r requirements.txt
 python run.py                                       # liste les questions de démonstration
 python run.py "Quel mois a eu le plus de commandes ?"
 python run.py --eval                                # le jeu d'évaluation
-pytest                                              # les 28 tests
+pytest                                              # les 33 tests
+streamlit run streamlit_app.py                      # l'interface de chat
 ```
+
+## L'interface de chat
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Une application de chat dans le navigateur : on pose une question en français, on voit l'agent travailler **étape par étape** (outil appelé, requête SQL, résultat), puis la réponse, un graphique et le tableau.
+
+- **Démonstration** (par défaut) : le modèle scripté répond aux questions proposées, sans clé ni réseau.
+- **Vrai modèle** : choisissez Hugging Face, Groq ou Mistral dans le menu de gauche (clé dans `.env`) et posez **n'importe quelle question**. Chaque question envoie une ou plusieurs requêtes au fournisseur choisi, dans la limite de son offre gratuite.
+
+L'interface réutilise exactement la même boucle, les mêmes outils et les mêmes garde-fous que la ligne de commande (`run_agent` avec le rappel `on_step`).
 
 ## Le notebook : l'exécution pas à pas
 
@@ -43,7 +57,7 @@ Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une
 
 ## Par où commencer la lecture
 
-0. [`notebooks/01_agent_pas_a_pas.ipynb`](notebooks/01_agent_pas_a_pas.ipynb) : le tout, pas à pas.
+0. [`notebooks/01_agent_pas_a_pas.ipynb`](notebooks/01_agent_pas_a_pas.ipynb) : le tout, pas à pas. Puis [`streamlit_app.py`](streamlit_app.py) pour voir l'agent travailler dans une interface.
 1. [`src/analyst_agent/agent.py`](src/analyst_agent/agent.py) : **la boucle**. Quatre garde-fous y sont numérotés en commentaires.
 2. [`src/analyst_agent/tools.py`](src/analyst_agent/tools.py) : **les outils**, et la sécurité en deux couches (filtre sur la requête + connexion en lecture seule).
 3. [`src/analyst_agent/scenarios.py`](src/analyst_agent/scenarios.py) : les quatre scénarios, dont un modèle qui se trompe puis se corrige, et un autre qui tente une suppression.
