@@ -132,13 +132,11 @@ with st.sidebar:
     if mode == "Démonstration":
         st.caption("Un modèle scripté rejoue un scénario : aucune clé, aucun réseau. Choisissez une question proposée.")
     else:
-        provider = st.selectbox("Fournisseur", list(PROVIDERS), key="provider")
+        provider = st.selectbox("Fournisseur", list(PROVIDERS), key="provider", format_func=str.capitalize)
         conf = PROVIDERS[provider]
         st.caption(f"Modèle : `{os.environ.get(conf['model_env']) or conf['default_model']}`")
-        if os.environ.get(conf["key_env"]):
-            st.caption(":material/key: Clé détectée dans le fichier .env")
-        else:
-            st.caption(f":material/key_off: Clé {conf['key_env']} absente du fichier .env")
+        if not os.environ.get(conf["key_env"]):  # on ne signale que ce qui bloque
+            st.error(f"Ajoutez {conf['key_env']} dans le fichier .env, puis relancez l'application.", icon=":material/key_off:")
 
     if mode == "Vrai modèle":
         if st.button("Modèles de mon compte", icon=":material/list:", width="stretch",
