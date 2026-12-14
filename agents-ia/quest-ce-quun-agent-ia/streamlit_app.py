@@ -136,9 +136,9 @@ with st.sidebar:
         conf = PROVIDERS[provider]
         st.caption(f"Modèle : `{os.environ.get(conf['model_env']) or conf['default_model']}`")
         if os.environ.get(conf["key_env"]):
-            st.success(f"Clé {conf['key_env']} détectée", icon=":material/key:")
+            st.caption(":material/key: Clé détectée dans le fichier .env")
         else:
-            st.warning(f"Clé {conf['key_env']} absente du fichier .env", icon=":material/key_off:")
+            st.caption(f":material/key_off: Clé {conf['key_env']} absente du fichier .env")
 
     if mode == "Vrai modèle":
         if st.button("Modèles de mon compte", icon=":material/list:", width="stretch",
