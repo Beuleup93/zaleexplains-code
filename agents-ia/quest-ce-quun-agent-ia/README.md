@@ -55,7 +55,7 @@ Pour brancher un vrai modèle, **Groq** ou **Mistral** (deux offres gratuites) (
    ```bash
    python run.py --models          # liste les modèles du fournisseur choisi dans LLM_PROVIDER
    ```
-   puis mettez le modèle choisi dans `GROQ_MODEL` ou `MISTRAL_MODEL` (le nom seul : `GROQ_MODEL=openai/gpt-oss-120b`). ;
+   puis mettez le modèle choisi dans `GROQ_MODEL` ou `MISTRAL_MODEL` (le nom seul : `GROQ_MODEL=openai/gpt-oss-120b`) ;
 4. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
 
 **Mistral** peut répondre `HTTP 403` avec une page web : un pare-feu ou un proxy d'entreprise bloque alors `api.mistral.ai`. Essayez depuis un autre réseau. **Groq** fonctionne avec les mêmes étapes ; l'agent se comporte à l'identique avec les deux.
