@@ -46,18 +46,17 @@ def test_reponse_finale_et_historique_converti(monkeypatch):
 
 
 def test_fournisseurs_et_configuration(monkeypatch):
-    monkeypatch.setenv("HUGGINGFACEHUB_API_TOKEN", "hf_x")
-    llm = OpenAICompatibleLLM(provider="huggingface")
-    assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x"
-    assert llm.model == "zai-org/GLM-4.6"  # modèle par défaut du fournisseur
+    monkeypatch.setenv("GROQ_API_KEY", "gq_x")
+    llm = OpenAICompatibleLLM(provider="groq")
+    assert llm.base_url == "https://api.groq.com/openai/v1" and llm.api_key == "gq_x"
+    assert llm.model == "openai/gpt-oss-120b"  # modèle par défaut du fournisseur
 
-    monkeypatch.setenv("HUGGINGFACE_MODEL", "un/modele")  # surcharge par .env
-    assert OpenAICompatibleLLM(provider="huggingface").model == "un/modele"
+    monkeypatch.setenv("GROQ_MODEL", "un/modele")  # surcharge par .env
+    assert OpenAICompatibleLLM(provider="groq").model == "un/modele"
 
     monkeypatch.setenv("MISTRAL_API_KEY", "mi_x")
     llm = OpenAICompatibleLLM(provider="mistral")
     assert llm.base_url == "https://api.mistral.ai/v1" and llm.api_key == "mi_x" and llm.model == "mistral-large-latest"
-    assert OpenAICompatibleLLM(provider="groq", api_key="g").model == "openai/gpt-oss-120b"
 
 
 def test_erreurs_de_configuration_explicites(monkeypatch):

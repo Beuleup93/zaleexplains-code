@@ -4,7 +4,7 @@ Lancer :  streamlit run streamlit_app.py
 
 Deux modes (menu de gauche) :
   - Démonstration : le modèle scripté répond aux questions proposées, sans clé ni réseau ;
-  - Vrai modèle   : Hugging Face, Groq ou Mistral (clé dans le fichier .env), questions libres en français.
+  - Vrai modèle   : Groq ou Mistral (clé dans le fichier .env), questions libres en français.
 Dans les deux cas, ce sont les mêmes outils, les mêmes garde-fous et la même boucle.
 """
 
@@ -150,7 +150,7 @@ with st.sidebar:
         shown = st.session_state.get("models")
         if shown and shown[0] == provider:
             st.code("\n".join(shown[1]), language=None)
-            st.caption("Copiez un identifiant dans le fichier .env (GROQ_MODEL, MISTRAL_MODEL ou HUGGINGFACE_MODEL).")
+            st.caption("Copiez un identifiant dans le fichier .env (GROQ_MODEL ou MISTRAL_MODEL).")
 
     st.button("Nouvelle conversation", icon=":material/edit_square:", width="stretch", on_click=new_conversation)
 

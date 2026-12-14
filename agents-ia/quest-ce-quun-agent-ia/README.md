@@ -31,7 +31,7 @@ streamlit run streamlit_app.py
 Une application de chat dans le navigateur : on pose une question en français, on voit l'agent travailler **étape par étape** (outil appelé, requête SQL, résultat), puis la réponse, un graphique et le tableau.
 
 - **Démonstration** (par défaut) : le modèle scripté répond aux questions proposées, sans clé ni réseau.
-- **Vrai modèle** : choisissez Hugging Face, Groq ou Mistral dans le menu de gauche (clé dans `.env`) et posez **n'importe quelle question**. Chaque question envoie une ou plusieurs requêtes au fournisseur choisi, dans la limite de son offre gratuite.
+- **Vrai modèle** : choisissez Groq ou Mistral dans le menu de gauche (clé dans `.env`) et posez **n'importe quelle question**. Chaque question envoie une ou plusieurs requêtes au fournisseur choisi, dans la limite de son offre gratuite.
 
 L'interface réutilise exactement la même boucle, les mêmes outils et les mêmes garde-fous que la ligne de commande (`run_agent` avec le rappel `on_step`).
 
@@ -47,20 +47,20 @@ Sans clé ni réseau, un **modèle scripté** rejoue un scénario écrit à l'av
 il sert à exécuter, pour de vrai, la boucle, les outils et les garde-fous, avec le même résultat à chaque fois.
 Ce qui est réel : la base, les requêtes SQL, les refus, le journal et les mesures.
 
-Pour brancher un vrai modèle, **Hugging Face**, **Groq** ou **Mistral** (trois offres gratuites) (API « chat completions » avec appel d'outils) :
+Pour brancher un vrai modèle, **Groq** ou **Mistral** (deux offres gratuites) (API « chat completions » avec appel d'outils) :
 
 1. copiez `.env.example` en `.env` ;
-2. renseignez `LLM_PROVIDER` (`huggingface`, `groq` ou `mistral`) et la clé correspondante (`HUGGINGFACEHUB_API_TOKEN`, `GROQ_API_KEY` ou `MISTRAL_API_KEY`) ;
+2. renseignez `LLM_PROVIDER` (`groq` ou `mistral`) et la clé correspondante (`GROQ_API_KEY` ou `MISTRAL_API_KEY`) ;
 3. **vérifiez quels modèles votre compte peut appeler** (la liste dépend de votre compte et des fournisseurs activés) :
    ```bash
-   python run.py --models          # PowerShell : $env:LLM_PROVIDER="huggingface"; python run.py --models
+   python run.py --models          # liste les modèles du fournisseur choisi dans LLM_PROVIDER
    ```
-   puis mettez le modèle choisi dans `HUGGINGFACE_MODEL`, `GROQ_MODEL` ou `MISTRAL_MODEL` (le nom seul : `GROQ_MODEL=openai/gpt-oss-120b`). Sur Hugging Face, activez d'abord au moins un fournisseur sur <https://huggingface.co/settings/inference-providers> ;
+   puis mettez le modèle choisi dans `GROQ_MODEL` ou `MISTRAL_MODEL` (le nom seul : `GROQ_MODEL=openai/gpt-oss-120b`). ;
 4. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
 
-**Hugging Face** : les « Inference Providers » ne donnent qu'un petit crédit gratuit mensuel. Une fois épuisé, l'API répond **HTTP 402** (« Purchase pre-paid credits… ») : il faut acheter des crédits ou prendre l'abonnement PRO. Pour rester gratuit, utilisez **Groq** ; l'agent fonctionne à l'identique avec les trois fournisseurs.
+**Mistral** peut répondre `HTTP 403` avec une page web : un pare-feu ou un proxy d'entreprise bloque alors `api.mistral.ai`. Essayez depuis un autre réseau. **Groq** fonctionne avec les mêmes étapes ; l'agent se comporte à l'identique avec les deux.
 
-Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Chaque fournisseur a un **modèle par défaut** (`mistral-large-latest`, `zai-org/GLM-4.6`, `openai/gpt-oss-120b`), modifiable avec `MISTRAL_MODEL`, `HUGGINGFACE_MODEL` ou `GROQ_MODEL`. Le modèle **doit gérer l'appel d'outils** : les modèles « raisonneurs » comme DeepSeek-R1 y sont parfois peu fiables, et un petit modèle (8 milliards de paramètres) se trompe plus souvent sur les enchaînements. **Votre compte n'a pas forcément accès à tous les modèles** (certains sont réservés à des offres payantes) : `python run.py --models` liste ceux que le fournisseur de `LLM_PROVIDER` vous autorise. Comparer les modèles avec `python run.py --eval` est précisément l'intérêt du jeu d'évaluation. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
+Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Chaque fournisseur a un **modèle par défaut** (`mistral-large-latest`, `openai/gpt-oss-120b`), modifiable avec `MISTRAL_MODEL` ou `GROQ_MODEL`. Le modèle **doit gérer l'appel d'outils** : les modèles « raisonneurs » comme DeepSeek-R1 y sont parfois peu fiables, et un petit modèle (8 milliards de paramètres) se trompe plus souvent sur les enchaînements. **Votre compte n'a pas forcément accès à tous les modèles** (certains sont réservés à des offres payantes) : `python run.py --models` liste ceux que le fournisseur de `LLM_PROVIDER` vous autorise. Comparer les modèles avec `python run.py --eval` est précisément l'intérêt du jeu d'évaluation. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
 
 ## Par où commencer la lecture
 
@@ -70,7 +70,7 @@ Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une
 3. [`src/analyst_agent/scenarios.py`](src/analyst_agent/scenarios.py) : les quatre scénarios, dont un modèle qui se trompe puis se corrige, et un autre qui tente une suppression.
 4. [`tests/`](tests) : la meilleure façon de comprendre ce que chaque pièce promet.
 5. [`src/analyst_agent/evaluation.py`](src/analyst_agent/evaluation.py) : le jeu d'évaluation, avec attendus calculés dans la base.
-6. [`src/analyst_agent/llm.py`](src/analyst_agent/llm.py) : le modèle scripté et l'adaptateur vers Hugging Face / Groq / Mistral.
+6. [`src/analyst_agent/llm.py`](src/analyst_agent/llm.py) : le modèle scripté et l'adaptateur vers Groq / Mistral.
 
 ## Ce que montre le projet
 

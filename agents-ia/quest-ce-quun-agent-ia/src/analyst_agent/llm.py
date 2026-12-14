@@ -43,11 +43,9 @@ class ScriptedLLM:
         return step(history) if callable(step) else step
 
 
-# Les trois fournisseurs utilisés ici ont une offre gratuite et exposent une API compatible « chat completions » avec appel d'outils.
+# Les deux fournisseurs utilisés ici ont une offre gratuite et exposent une API compatible « chat completions » avec appel d'outils.
 # Pour chacun : l'adresse de l'API, la variable de la clé, la variable du modèle et le modèle par défaut.
 PROVIDERS = {
-    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN",
-                    "model_env": "HUGGINGFACE_MODEL", "default_model": "zai-org/GLM-4.6"},
     "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
              "model_env": "GROQ_MODEL", "default_model": "openai/gpt-oss-120b"},
     "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY",
@@ -64,7 +62,7 @@ def available_models(provider: str | None = None, api_key: str | None = None) ->
     Les offres changent vite et certains modèles sont réservés à des comptes payants : cette liste évite de deviner.
     """
     load_dotenv()
-    provider = provider or os.environ.get("LLM_PROVIDER", "huggingface")
+    provider = provider or os.environ.get("LLM_PROVIDER", "groq")
     if provider not in PROVIDERS:
         raise ValueError(f"fournisseur inconnu : {provider!r} (choix : {', '.join(PROVIDERS)})")
     conf = PROVIDERS[provider]
@@ -84,18 +82,18 @@ def available_models(provider: str | None = None, api_key: str | None = None) ->
 
 
 class OpenAICompatibleLLM:
-    """Un vrai modèle (Hugging Face, Groq ou Mistral), via une API « chat completions » avec appel d'outils.
+    """Un vrai modèle (Groq ou Mistral), via une API « chat completions » avec appel d'outils.
 
     Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
-      LLM_PROVIDER = huggingface | groq | mistral
-      HUGGINGFACEHUB_API_TOKEN, GROQ_API_KEY ou MISTRAL_API_KEY = votre clé
-      HUGGINGFACE_MODEL, GROQ_MODEL ou MISTRAL_MODEL = identifiant du modèle (facultatif : un défaut existe)
+      LLM_PROVIDER = groq | mistral
+      GROQ_API_KEY ou MISTRAL_API_KEY = votre clé
+      GROQ_MODEL ou MISTRAL_MODEL = identifiant du modèle (facultatif : un défaut existe)
     Le modèle doit gérer l'appel d'outils (function calling).
     """
 
     def __init__(self, provider: str | None = None, model: str | None = None, api_key: str | None = None):
         load_dotenv()  # lit .env s'il existe ; les variables déjà définies dans l'environnement restent prioritaires
-        provider = provider or os.environ.get("LLM_PROVIDER", "huggingface")
+        provider = provider or os.environ.get("LLM_PROVIDER", "groq")
         if provider not in PROVIDERS:
             raise ValueError(f"fournisseur inconnu : {provider!r} (choix : {', '.join(PROVIDERS)})")
         conf = PROVIDERS[provider]
