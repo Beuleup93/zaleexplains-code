@@ -49,13 +49,38 @@ PROVIDERS = {
     "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN",
                     "model_env": "HUGGINGFACE_MODEL", "default_model": "deepseek-ai/DeepSeek-R1"},
     "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
-             "model_env": "GROQ_MODEL", "default_model": "llama-3.1-8b-instant"},
+             "model_env": "GROQ_MODEL", "default_model": "openai/gpt-oss-120b"},
     "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY",
                 "model_env": "MISTRAL_MODEL", "default_model": "mistral-large-latest"},
 }
 
 # Certains modèles « raisonneurs » (DeepSeek-R1…) écrivent leur réflexion entre <think> et </think> : on la retire.
 THINK = re.compile(r"<think>.*?</think>", re.DOTALL)
+
+
+def available_models(provider: str | None = None, api_key: str | None = None) -> list[str]:
+    """Les identifiants de modèles que VOTRE compte peut utiliser chez ce fournisseur (requête GET, lecture seule).
+
+    Les offres changent vite et certains modèles sont réservés à des comptes payants : cette liste évite de deviner.
+    """
+    load_dotenv()
+    provider = provider or os.environ.get("LLM_PROVIDER", "huggingface")
+    if provider not in PROVIDERS:
+        raise ValueError(f"fournisseur inconnu : {provider!r} (choix : {', '.join(PROVIDERS)})")
+    conf = PROVIDERS[provider]
+    key = api_key or os.environ.get(conf["key_env"], "")
+    if not key:
+        raise RuntimeError(f"clé absente : renseignez {conf['key_env']} dans le fichier .env")
+    request = urllib.request.Request(
+        f"{conf['base_url']}/models",
+        headers={"Authorization": f"Bearer {key}", "User-Agent": "analyst-agent/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.load(response)
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError(f"{provider} a répondu HTTP {exc.code} à la demande de liste des modèles") from exc
+    return sorted(m["id"] for m in data.get("data", []))
 
 
 class OpenAICompatibleLLM:
@@ -124,7 +149,9 @@ class OpenAICompatibleLLM:
             if detail.lstrip().lower().startswith(("<html", "<!doctype", "<head")):
                 detail = ("la réponse est une page web (HTML) et non celle de l'API : un proxy ou un pare-feu "
                           "d'entreprise bloque sans doute ce fournisseur depuis ce réseau")
-            detail = detail[:300]
+            if exc.code == 404 and "model" in detail.lower():
+                detail += "  -> Modèle introuvable ou non accessible à votre compte : listez ceux disponibles avec `python run.py --models`."
+            detail = detail[:400]
             raise RuntimeError(f"{self.provider} a répondu HTTP {exc.code} pour le modèle « {self.model} » : {detail}") from exc
         calls = message.get("tool_calls") or []
         if calls:  # on traite un appel d'outil à la fois, pour garder la boucle lisible

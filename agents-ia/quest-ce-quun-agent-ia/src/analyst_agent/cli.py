@@ -18,12 +18,24 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("question", nargs="?", help="la question à poser")
     parser.add_argument("--live", action="store_true",
                         help="utilise un vrai modèle (Hugging Face, Groq ou Mistral, configuré dans le fichier .env)")
+    parser.add_argument("--models", action="store_true",
+                        help="liste les modèles utilisables avec votre compte (fournisseur de LLM_PROVIDER)")
     parser.add_argument("--eval", action="store_true", help="lance le jeu d'évaluation (modèle scripté)")
     parser.add_argument("--db", default="data/demo.sqlite", help="chemin de la base de démonstration")
     args = parser.parse_args(argv)
 
     if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
         sys.stdout.reconfigure(encoding="utf-8")  # accents et « € » sous Windows
+
+    if args.models:
+        from .llm import available_models
+
+        try:
+            for model_id in available_models():
+                print(model_id)
+        except (RuntimeError, ValueError) as exc:
+            parser.error(str(exc))
+        return 0
 
     if args.eval:
         from .evaluation import evaluate

@@ -57,7 +57,7 @@ def test_fournisseurs_et_configuration(monkeypatch):
     monkeypatch.setenv("MISTRAL_API_KEY", "mi_x")
     llm = OpenAICompatibleLLM(provider="mistral")
     assert llm.base_url == "https://api.mistral.ai/v1" and llm.api_key == "mi_x" and llm.model == "mistral-large-latest"
-    assert OpenAICompatibleLLM(provider="groq", api_key="g").model == "llama-3.1-8b-instant"
+    assert OpenAICompatibleLLM(provider="groq", api_key="g").model == "openai/gpt-oss-120b"
 
 
 def test_erreurs_de_configuration_explicites(monkeypatch):
@@ -117,3 +117,18 @@ def test_page_html_d_un_proxy_expliquee(monkeypatch):
     with pytest.raises(RuntimeError) as err:
         make()([{"role": "user", "content": "q"}], [])
     assert "pare-feu" in str(err.value) and "<html" not in str(err.value)
+
+
+def test_liste_des_modeles(monkeypatch):
+    from analyst_agent.llm import available_models
+
+    opener, seen = fake_urlopen({})
+    payload = {"data": [{"id": "b-model"}, {"id": "a-model"}]}
+
+    def _open(request, timeout):
+        seen["url"] = request.full_url
+        return io.BytesIO(json.dumps(payload).encode())
+
+    monkeypatch.setattr("urllib.request.urlopen", _open)
+    assert available_models("groq", api_key="k") == ["a-model", "b-model"]
+    assert seen["url"] == "https://api.groq.com/openai/v1/models"

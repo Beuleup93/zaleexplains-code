@@ -27,7 +27,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 from analyst_agent import build_demo_db, run_agent  # noqa: E402
 from analyst_agent.agent import TraceEntry  # noqa: E402
-from analyst_agent.llm import PROVIDERS, OpenAICompatibleLLM  # noqa: E402
+from analyst_agent.llm import PROVIDERS, OpenAICompatibleLLM, available_models  # noqa: E402
 from analyst_agent.scenarios import SCENARIOS  # noqa: E402
 from analyst_agent.tools import DataTools  # noqa: E402
 
@@ -139,6 +139,18 @@ with st.sidebar:
             st.success(f"Clé {conf['key_env']} détectée", icon=":material/key:")
         else:
             st.warning(f"Clé {conf['key_env']} absente du fichier .env", icon=":material/key_off:")
+
+    if mode == "Vrai modèle":
+        if st.button("Modèles de mon compte", icon=":material/list:", width="stretch",
+                     help="Interroge le fournisseur choisi (une requête, lecture seule)"):
+            try:
+                st.session_state.models = (provider, available_models(provider))
+            except (RuntimeError, ValueError) as exc:
+                st.session_state.models = (provider, [f"Erreur : {exc}"])
+        shown = st.session_state.get("models")
+        if shown and shown[0] == provider:
+            st.code("\n".join(shown[1]), language=None)
+            st.caption("Copiez un identifiant dans le fichier .env (GROQ_MODEL, MISTRAL_MODEL ou HUGGINGFACE_MODEL).")
 
     st.button("Nouvelle conversation", icon=":material/edit_square:", width="stretch", on_click=new_conversation)
 
