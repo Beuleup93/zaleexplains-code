@@ -169,7 +169,10 @@ if not st.session_state.messages:
 
 for msg in st.session_state.messages:
     with st.chat_message(msg["role"]):
-        draw_assistant(msg) if msg["role"] == "assistant" else st.markdown(msg["content"])
+        if msg["role"] == "assistant":
+            draw_assistant(msg)
+        else:
+            st.markdown(msg["content"])
 
 if prompt:
     st.session_state.messages.append({"id": uuid.uuid4().hex, "role": "user", "content": prompt})

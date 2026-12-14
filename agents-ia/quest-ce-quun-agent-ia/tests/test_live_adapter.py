@@ -88,3 +88,32 @@ def test_erreur_http_expliquee(monkeypatch):
     monkeypatch.setattr("urllib.request.urlopen", refuse)
     with pytest.raises(RuntimeError, match="HTTP 400.*does not support tools"):
         make()([{"role": "user", "content": "q"}], [])
+
+
+def test_en_tete_user_agent_envoye(monkeypatch):
+    opener, seen = fake_urlopen({"content": "ok"})
+    captured = {}
+
+    def spy(request, timeout):
+        captured["ua"] = request.get_header("User-agent")
+        return opener(request, timeout)
+
+    monkeypatch.setattr("urllib.request.urlopen", spy)
+    make()([{"role": "user", "content": "q"}], [])
+    assert captured["ua"] == "analyst-agent/1.0"  # pas « Python-urllib », refusé par certains fournisseurs
+
+
+def test_page_html_d_un_proxy_expliquee(monkeypatch):
+    import urllib.error
+
+    import pytest
+
+    html = b'<html><head><meta name="description" content="Zscaler makes the internet safe"/></head></html>'
+
+    def bloque(request, timeout):
+        raise urllib.error.HTTPError(request.full_url, 403, "Forbidden", {}, io.BytesIO(html))
+
+    monkeypatch.setattr("urllib.request.urlopen", bloque)
+    with pytest.raises(RuntimeError) as err:
+        make()([{"role": "user", "content": "q"}], [])
+    assert "pare-feu" in str(err.value) and "<html" not in str(err.value)

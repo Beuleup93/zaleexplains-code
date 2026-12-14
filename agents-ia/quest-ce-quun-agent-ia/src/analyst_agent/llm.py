@@ -107,14 +107,24 @@ class OpenAICompatibleLLM:
         request = urllib.request.Request(
             f"{self.base_url}/chat/completions",
             data=json.dumps(payload).encode(),
-            headers={"Content-Type": "application/json", "Authorization": f"Bearer {self.api_key}"},
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": f"Bearer {self.api_key}",
+                # Sans cet en-tête, urllib se présente comme « Python-urllib » et certains fournisseurs
+                # protégés par Cloudflare (dont Groq, erreur 1010) refusent la requête.
+                "User-Agent": "analyst-agent/1.0",
+            },
         )
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
                 message = json.load(response)["choices"][0]["message"]
         except urllib.error.HTTPError as exc:
             # Le corps de la réponse dit POURQUOI (modèle inconnu, outils non gérés, quota…) : on le remonte.
-            detail = exc.read().decode("utf-8", "replace")[:300] if exc.fp else ""
+            detail = exc.read().decode("utf-8", "replace") if exc.fp else ""
+            if detail.lstrip().lower().startswith(("<html", "<!doctype", "<head")):
+                detail = ("la réponse est une page web (HTML) et non celle de l'API : un proxy ou un pare-feu "
+                          "d'entreprise bloque sans doute ce fournisseur depuis ce réseau")
+            detail = detail[:300]
             raise RuntimeError(f"{self.provider} a répondu HTTP {exc.code} pour le modèle « {self.model} » : {detail}") from exc
         calls = message.get("tool_calls") or []
         if calls:  # on traite un appel d'outil à la fois, pour garder la boucle lisible
