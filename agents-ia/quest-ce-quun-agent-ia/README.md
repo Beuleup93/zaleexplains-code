@@ -33,13 +33,13 @@ Sans clé ni réseau, un **modèle scripté** rejoue un scénario écrit à l'av
 il sert à exécuter, pour de vrai, la boucle, les outils et les garde-fous, avec le même résultat à chaque fois.
 Ce qui est réel : la base, les requêtes SQL, les refus, le journal et les mesures.
 
-Pour brancher un vrai modèle, **Hugging Face** ou **Groq** (API « chat completions » avec appel d'outils) :
+Pour brancher un vrai modèle, **Hugging Face**, **Groq** ou **Mistral** (trois offres gratuites) (API « chat completions » avec appel d'outils) :
 
 1. copiez `.env.example` en `.env` ;
-2. renseignez `LLM_PROVIDER` (`huggingface` ou `groq`), la clé correspondante (`HUGGINGFACEHUB_API_TOKEN` ou `GROQ_API_KEY`) et `LLM_MODEL` ;
+2. renseignez `LLM_PROVIDER` (`huggingface`, `groq` ou `mistral`), la clé correspondante (`HUGGINGFACEHUB_API_TOKEN`, `GROQ_API_KEY` ou `MISTRAL_API_KEY`) et `LLM_MODEL` ;
 3. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
 
-Le modèle choisi **doit gérer l'appel d'outils**. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
+Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Le modèle choisi **doit gérer l'appel d'outils**. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
 
 ## Par où commencer la lecture
 
@@ -49,7 +49,7 @@ Le modèle choisi **doit gérer l'appel d'outils**. Le fichier `.env` n'est jama
 3. [`src/analyst_agent/scenarios.py`](src/analyst_agent/scenarios.py) : les quatre scénarios, dont un modèle qui se trompe puis se corrige, et un autre qui tente une suppression.
 4. [`tests/`](tests) : la meilleure façon de comprendre ce que chaque pièce promet.
 5. [`src/analyst_agent/evaluation.py`](src/analyst_agent/evaluation.py) : le jeu d'évaluation, avec attendus calculés dans la base.
-6. [`src/analyst_agent/llm.py`](src/analyst_agent/llm.py) : le modèle scripté et l'adaptateur vers Hugging Face / Groq.
+6. [`src/analyst_agent/llm.py`](src/analyst_agent/llm.py) : le modèle scripté et l'adaptateur vers Hugging Face / Groq / Mistral.
 
 ## Ce que montre le projet
 

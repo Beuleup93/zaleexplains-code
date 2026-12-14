@@ -51,6 +51,10 @@ def test_fournisseurs_et_configuration(monkeypatch):
     llm = OpenAICompatibleLLM(provider="huggingface")
     assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x" and llm.model == "un/modele"
 
+    monkeypatch.setenv("MISTRAL_API_KEY", "mi_x")
+    llm = OpenAICompatibleLLM(provider="mistral")
+    assert llm.base_url == "https://api.mistral.ai/v1" and llm.api_key == "mi_x"
+
 
 def test_erreurs_de_configuration_explicites(monkeypatch):
     import pytest

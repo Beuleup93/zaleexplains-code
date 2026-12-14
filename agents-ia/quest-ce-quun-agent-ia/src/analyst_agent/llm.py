@@ -41,19 +41,20 @@ class ScriptedLLM:
         return step(history) if callable(step) else step
 
 
-# Les deux fournisseurs utilisés ici exposent une API compatible « chat completions » avec appel d'outils.
+# Les trois fournisseurs utilisés ici ont une offre gratuite et exposent une API compatible « chat completions » avec appel d'outils.
 PROVIDERS = {
     "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN"},
     "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY"},
+    "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY"},
 }
 
 
 class OpenAICompatibleLLM:
-    """Un vrai modèle (Hugging Face ou Groq), via une API « chat completions » avec appel d'outils.
+    """Un vrai modèle (Hugging Face, Groq ou Mistral), via une API « chat completions » avec appel d'outils.
 
     Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
-      LLM_PROVIDER = huggingface | groq
-      HUGGINGFACEHUB_API_TOKEN ou GROQ_API_KEY = votre clé
+      LLM_PROVIDER = huggingface | groq | mistral
+      HUGGINGFACEHUB_API_TOKEN, GROQ_API_KEY ou MISTRAL_API_KEY = votre clé
       LLM_MODEL = identifiant du modèle (il doit gérer l'appel d'outils)
     """
 
