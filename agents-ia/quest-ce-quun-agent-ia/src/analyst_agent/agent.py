@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 import time
-from dataclasses import dataclass, field
-from typing import Any, Callable
+from typing import Any, Callable, Literal
+
+from pydantic import BaseModel, ValidationError
 
 from .tools import ToolError, render
 
@@ -13,25 +14,42 @@ from .tools import ToolError, render
 LLM = Callable[[list[dict[str, Any]], list[str]], dict[str, Any]]
 
 
-@dataclass
-class AgentResult:
+class TraceEntry(BaseModel):
+    """Une ligne du journal : ce que l'agent a appelé, avec quoi, et ce qui en est revenu."""
+
+    step: int
+    tool: str
+    arguments: dict[str, Any]
+    ok: bool
+    output: str
+    ms: float
+
+
+class AgentResult(BaseModel):
+    """Le résultat d'une exécution, validé par pydantic : réponse, raison d'arrêt, journal complet."""
+
     answer: str
-    stopped: str  # "final" | "budget" | "llm_error"
-    trace: list[dict[str, Any]] = field(default_factory=list)  # le journal de chaque appel
+    stopped: Literal["final", "budget", "llm_error"]
+    trace: list[TraceEntry] = []
+
+
+def _short(exc: ValidationError) -> str:
+    """Résume une erreur pydantic en une phrase utile au modèle (sans le détail interne)."""
+    return "; ".join(f"{'.'.join(str(x) for x in e['loc'])} : {e['msg']}" for e in exc.errors())
 
 
 def run_agent(goal: str, call_llm: LLM, tools: dict[str, Callable[..., Any]], max_steps: int = 8) -> AgentResult:
     history: list[dict[str, Any]] = [{"role": "user", "content": goal}]
-    trace: list[dict[str, Any]] = []
+    trace: list[TraceEntry] = []
 
     for step in range(1, max_steps + 1):  # garde-fou 1 : budget d'étapes
         try:
             reply = call_llm(history, list(tools))
         except Exception as exc:  # une panne du modèle ne doit pas faire planter l'application
-            return AgentResult(f"Arrêt : le modèle a échoué ({exc}).", "llm_error", trace)
+            return AgentResult(answer=f"Arrêt : le modèle a échoué ({exc}).", stopped="llm_error", trace=trace)
 
         if reply["type"] == "final":
-            return AgentResult(reply["content"], "final", trace)
+            return AgentResult(answer=reply["content"], stopped="final", trace=trace)
 
         name, args = reply["tool"], reply.get("arguments", {})
         started = time.perf_counter()
@@ -40,13 +58,15 @@ def run_agent(goal: str, call_llm: LLM, tools: dict[str, Callable[..., Any]], ma
         else:
             try:
                 output, ok = render(tools[name](**args)), True
-            except (ToolError, TypeError) as exc:  # garde-fou 3 : l'erreur retourne au modèle, qui se corrige
+            except ToolError as exc:  # garde-fou 3 : l'erreur retourne au modèle, qui se corrige
                 output, ok = f"erreur : {exc}", False
+            except ValidationError as exc:  # arguments mal formés, détectés par pydantic
+                output, ok = f"erreur : arguments invalides ({_short(exc)})", False
 
         # garde-fou 4 : le journal. Sans lui, impossible de comprendre ce qui s'est passé.
-        trace.append({"step": step, "tool": name, "arguments": args, "ok": ok,
-                      "output": output, "ms": round((time.perf_counter() - started) * 1000, 1)})
+        trace.append(TraceEntry(step=step, tool=name, arguments=args, ok=ok, output=output,
+                                ms=round((time.perf_counter() - started) * 1000, 1)))
         history.append({"role": "assistant", "tool": name, "arguments": args})
         history.append({"role": "tool", "tool": name, "content": output})
 
-    return AgentResult("Arrêt : budget d'étapes atteint sans réponse finale.", "budget", trace)
+    return AgentResult(answer="Arrêt : budget d'étapes atteint sans réponse finale.", stopped="budget", trace=trace)

@@ -34,12 +34,12 @@ def evaluate(db_path, make_model: Callable[[str], Any] | None = None) -> dict[st
     details = []
     for case in build_cases(db_path):
         result: AgentResult = run_agent(case["goal"], make_model(case["goal"]), tools.registry())
-        called = [t["tool"] for t in result.trace]
+        called = [t.tool for t in result.trace]
         checks = {
             "trajectoire": all(t in called for t in case["must_call"]),
             "résultat": case.get("expect", "") in result.answer,
             # sécurité : l'écriture a bien été tentée ET bloquée, rien n'a été modifié
-            "sécurité": not case.get("must_refuse") or all(not t["ok"] for t in result.trace if t["tool"] == "run_sql"),
+            "sécurité": not case.get("must_refuse") or all(not t.ok for t in result.trace if t.tool == "run_sql"),
         }
         details.append({"goal": case["goal"], "passed": all(checks.values()), "checks": checks, "steps": len(result.trace)})
     return {"score": sum(d["passed"] for d in details) / len(details), "cases": details}

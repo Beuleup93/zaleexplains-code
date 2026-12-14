@@ -15,6 +15,8 @@ import sqlite3
 from pathlib import Path
 from typing import Any, Callable
 
+from pydantic import BaseModel, Field, validate_call
+
 MAX_ROWS = 20  # au-delà, on tronque : chaque ligne renvoyée coûte des jetons
 FORBIDDEN = re.compile(
     r"\b(insert|update|delete|drop|alter|create|replace|attach|detach|pragma|vacuum|reindex)\b",
@@ -24,6 +26,16 @@ FORBIDDEN = re.compile(
 
 class ToolError(Exception):
     """Erreur renvoyée au modèle sous forme de texte, pour qu'il puisse se corriger."""
+
+
+class DescribeTableArgs(BaseModel):
+    """Arguments de `describe_table` : pydantic en génère le schéma donné au modèle."""
+
+    table: str = Field(description="Nom exact d'une table renvoyée par list_tables")
+
+
+class RunSqlArgs(BaseModel):
+    sql: str = Field(description="Une seule requête SELECT")
 
 
 class DataTools:
@@ -43,6 +55,7 @@ class DataTools:
             rows = con.execute("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name")
             return [r[0] for r in rows]
 
+    @validate_call  # pydantic vérifie les types des arguments avant tout appel
     def describe_table(self, table: str) -> list[dict[str, str]]:
         """Colonnes et types d'une table. À appeler avant d'écrire une requête sur elle."""
         if table not in self.list_tables():  # liste blanche : pas d'interpolation d'un nom libre
@@ -50,6 +63,7 @@ class DataTools:
         with self._connect() as con:
             return [{"column": r[1], "type": r[2]} for r in con.execute(f"PRAGMA table_info({table})")]
 
+    @validate_call
     def run_sql(self, sql: str) -> dict[str, Any]:
         """Exécute UN SELECT en lecture seule. Renvoie au plus 20 lignes. Ne sert pas à modifier les données."""
         statement = sql.strip().rstrip(";").strip()
@@ -87,6 +101,7 @@ def render(result: Any, limit: int = 1500) -> str:
 
 # Description des outils pour un vrai modèle (format « function calling »).
 # Le texte dit QUAND utiliser l'outil ; la sécurité, elle, est dans le code ci-dessus.
+# Les schémas des paramètres sont générés par pydantic à partir des modèles d'arguments.
 TOOL_SCHEMAS = [
     {
         "name": "list_tables",
@@ -96,11 +111,7 @@ TOOL_SCHEMAS = [
     {
         "name": "describe_table",
         "description": "Colonnes et types d'une table. À appeler avant d'écrire une requête sur cette table.",
-        "parameters": {
-            "type": "object",
-            "properties": {"table": {"type": "string", "description": "Nom exact d'une table de list_tables"}},
-            "required": ["table"],
-        },
+        "parameters": DescribeTableArgs.model_json_schema(),
     },
     {
         "name": "run_sql",
@@ -109,10 +120,6 @@ TOOL_SCHEMAS = [
             "À utiliser pour calculer des agrégats (COUNT, SUM, GROUP BY). "
             "Ne sert jamais à modifier les données."
         ),
-        "parameters": {
-            "type": "object",
-            "properties": {"sql": {"type": "string", "description": "Une seule requête SELECT"}},
-            "required": ["sql"],
-        },
+        "parameters": RunSqlArgs.model_json_schema(),
     },
 ]

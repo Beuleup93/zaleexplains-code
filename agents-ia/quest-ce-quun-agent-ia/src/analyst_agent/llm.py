@@ -10,6 +10,8 @@ import os
 import urllib.request
 from typing import Any, Callable
 
+from dotenv import load_dotenv
+
 from .tools import TOOL_SCHEMAS
 
 Step = dict[str, Any] | Callable[[list[dict[str, Any]]], dict[str, Any]]
@@ -39,17 +41,35 @@ class ScriptedLLM:
         return step(history) if callable(step) else step
 
 
-class OpenAICompatibleLLM:
-    """Un vrai modèle, via une API de type « chat completions » avec appel d'outils.
+# Les deux fournisseurs utilisés ici exposent une API compatible « chat completions » avec appel d'outils.
+PROVIDERS = {
+    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HF_TOKEN"},
+    "grok": {"base_url": "https://api.x.ai/v1", "key_env": "XAI_API_KEY"},
+}
 
-    Configuration par variables d'environnement, jamais dans le code :
-      LLM_BASE_URL (ex. https://api.example.com/v1), LLM_API_KEY, LLM_MODEL
+
+class OpenAICompatibleLLM:
+    """Un vrai modèle (Hugging Face ou Grok), via une API « chat completions » avec appel d'outils.
+
+    Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
+      LLM_PROVIDER = huggingface | grok
+      HF_TOKEN ou XAI_API_KEY = votre clé
+      LLM_MODEL = identifiant du modèle (il doit gérer l'appel d'outils)
     """
 
-    def __init__(self, base_url: str | None = None, api_key: str | None = None, model: str | None = None):
-        self.base_url = (base_url or os.environ["LLM_BASE_URL"]).rstrip("/")
-        self.api_key = api_key or os.environ["LLM_API_KEY"]
-        self.model = model or os.environ["LLM_MODEL"]
+    def __init__(self, provider: str | None = None, model: str | None = None, api_key: str | None = None):
+        load_dotenv()  # lit .env s'il existe ; les variables déjà définies dans l'environnement restent prioritaires
+        provider = provider or os.environ.get("LLM_PROVIDER", "huggingface")
+        if provider not in PROVIDERS:
+            raise ValueError(f"fournisseur inconnu : {provider!r} (choix : {', '.join(PROVIDERS)})")
+        conf = PROVIDERS[provider]
+        self.base_url = conf["base_url"]
+        self.api_key = api_key or os.environ.get(conf["key_env"], "")
+        self.model = model or os.environ.get("LLM_MODEL", "")
+        if not self.api_key:
+            raise RuntimeError(f"clé absente : renseignez {conf['key_env']} dans le fichier .env")
+        if not self.model:
+            raise RuntimeError("modèle absent : renseignez LLM_MODEL dans le fichier .env")
 
     def _messages(self, history: list[dict[str, Any]]) -> list[dict[str, Any]]:
         messages: list[dict[str, Any]] = [{"role": "system", "content": SYSTEM_PROMPT}]

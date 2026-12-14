@@ -1,3 +1,9 @@
-# Le projet n'utilise que la bibliothèque standard de Python (3.10+).
-# Seuls les tests ont besoin d'un outil externe :
+# Versions figées (Python 3.10 ou plus)
+pydantic==2.14.4        # modèles de données et validation des arguments d'outils
+python-dotenv==1.2.4    # lecture du fichier .env (clés des fournisseurs)
+
+# Tests et notebook
 pytest==9.2.0
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0

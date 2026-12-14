@@ -17,7 +17,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="analyst_agent", description=__doc__)
     parser.add_argument("question", nargs="?", help="la question à poser")
     parser.add_argument("--live", action="store_true",
-                        help="utilise un vrai modèle (variables LLM_BASE_URL, LLM_API_KEY, LLM_MODEL)")
+                        help="utilise un vrai modèle (Hugging Face ou Grok, configuré dans le fichier .env)")
     parser.add_argument("--eval", action="store_true", help="lance le jeu d'évaluation (modèle scripté)")
     parser.add_argument("--db", default="data/demo.sqlite", help="chemin de la base de démonstration")
     args = parser.parse_args(argv)
@@ -44,7 +44,10 @@ def main(argv: list[str] | None = None) -> int:
     db = build_demo_db(Path(args.db)) if not Path(args.db).exists() else Path(args.db)
     tools = DataTools(db)
     if args.live:
-        model = OpenAICompatibleLLM()
+        try:
+            model = OpenAICompatibleLLM()
+        except (RuntimeError, ValueError) as exc:
+            parser.error(f"{exc}  (voir .env.example)")
     elif args.question in SCENARIOS:
         model = SCENARIOS[args.question]()
     else:
@@ -52,8 +55,8 @@ def main(argv: list[str] | None = None) -> int:
 
     result = run_agent(args.question, model, tools.registry())
     for t in result.trace:
-        flag = "ok " if t["ok"] else "ERR"
-        print(f'[{t["step"]}] {flag} {t["tool"]}({t["arguments"]})  {t["ms"]} ms')
-        print(f'      -> {t["output"][:140]}')
+        flag = "ok " if t.ok else "ERR"
+        print(f"[{t.step}] {flag} {t.tool}({t.arguments})  {t.ms} ms")
+        print(f"      -> {t.output[:140]}")
     print(f"\nRéponse ({result.stopped}) : {result.answer}")
     return 0

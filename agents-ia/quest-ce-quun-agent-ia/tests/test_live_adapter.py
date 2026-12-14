@@ -19,7 +19,7 @@ def fake_urlopen(message):
 
 
 def make():
-    return OpenAICompatibleLLM(base_url="https://exemple.test/v1/", api_key="secret", model="m")
+    return OpenAICompatibleLLM(provider="grok", api_key="secret", model="m")
 
 
 def test_appel_d_outil(monkeypatch):
@@ -27,7 +27,7 @@ def test_appel_d_outil(monkeypatch):
     monkeypatch.setattr("urllib.request.urlopen", opener)
     reply = make()([{"role": "user", "content": "q"}], ["run_sql"])
     assert reply == {"type": "tool", "tool": "run_sql", "arguments": {"sql": "SELECT 1"}}
-    assert seen["url"] == "https://exemple.test/v1/chat/completions" and seen["auth"] == "Bearer secret"
+    assert seen["url"] == "https://api.x.ai/v1/chat/completions" and seen["auth"] == "Bearer secret"
     assert [t["function"]["name"] for t in seen["body"]["tools"]] == ["run_sql"]
 
 
@@ -43,3 +43,21 @@ def test_reponse_finale_et_historique_converti(monkeypatch):
     roles = [m["role"] for m in seen["body"]["messages"]]
     assert roles == ["system", "user", "assistant", "tool"]
     assert seen["body"]["messages"][3]["tool_call_id"] == seen["body"]["messages"][2]["tool_calls"][0]["id"]
+
+
+def test_fournisseurs_et_configuration(monkeypatch):
+    monkeypatch.setenv("HF_TOKEN", "hf_x")
+    monkeypatch.setenv("LLM_MODEL", "un/modele")
+    llm = OpenAICompatibleLLM(provider="huggingface")
+    assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x" and llm.model == "un/modele"
+
+
+def test_erreurs_de_configuration_explicites(monkeypatch):
+    import pytest
+
+    monkeypatch.delenv("XAI_API_KEY", raising=False)
+    monkeypatch.setattr("analyst_agent.llm.load_dotenv", lambda: None)  # ne pas lire un vrai .env pendant les tests
+    with pytest.raises(RuntimeError, match="XAI_API_KEY"):
+        OpenAICompatibleLLM(provider="grok", model="m")
+    with pytest.raises(ValueError, match="inconnu"):
+        OpenAICompatibleLLM(provider="autre")
