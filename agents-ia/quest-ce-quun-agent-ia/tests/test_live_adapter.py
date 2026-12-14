@@ -47,13 +47,17 @@ def test_reponse_finale_et_historique_converti(monkeypatch):
 
 def test_fournisseurs_et_configuration(monkeypatch):
     monkeypatch.setenv("HUGGINGFACEHUB_API_TOKEN", "hf_x")
-    monkeypatch.setenv("LLM_MODEL", "un/modele")
     llm = OpenAICompatibleLLM(provider="huggingface")
-    assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x" and llm.model == "un/modele"
+    assert llm.base_url == "https://router.huggingface.co/v1" and llm.api_key == "hf_x"
+    assert llm.model == "deepseek-ai/DeepSeek-R1"  # modèle par défaut du fournisseur
+
+    monkeypatch.setenv("HUGGINGFACE_MODEL", "un/modele")  # surcharge par .env
+    assert OpenAICompatibleLLM(provider="huggingface").model == "un/modele"
 
     monkeypatch.setenv("MISTRAL_API_KEY", "mi_x")
     llm = OpenAICompatibleLLM(provider="mistral")
-    assert llm.base_url == "https://api.mistral.ai/v1" and llm.api_key == "mi_x"
+    assert llm.base_url == "https://api.mistral.ai/v1" and llm.api_key == "mi_x" and llm.model == "mistral-large-latest"
+    assert OpenAICompatibleLLM(provider="groq", api_key="g").model == "llama-3.1-8b-instant"
 
 
 def test_erreurs_de_configuration_explicites(monkeypatch):
@@ -65,3 +69,9 @@ def test_erreurs_de_configuration_explicites(monkeypatch):
         OpenAICompatibleLLM(provider="groq", model="m")
     with pytest.raises(ValueError, match="inconnu"):
         OpenAICompatibleLLM(provider="autre")
+
+
+def test_la_reflexion_think_est_retiree(monkeypatch):
+    opener, _ = fake_urlopen({"content": "<think>je réfléchis…\nplusieurs lignes</think>\nLa réponse est 42."})
+    monkeypatch.setattr("urllib.request.urlopen", opener)
+    assert make()([{"role": "user", "content": "q"}], [])["content"] == "La réponse est 42."

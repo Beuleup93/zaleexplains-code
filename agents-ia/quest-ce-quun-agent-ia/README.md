@@ -36,10 +36,10 @@ Ce qui est réel : la base, les requêtes SQL, les refus, le journal et les mesu
 Pour brancher un vrai modèle, **Hugging Face**, **Groq** ou **Mistral** (trois offres gratuites) (API « chat completions » avec appel d'outils) :
 
 1. copiez `.env.example` en `.env` ;
-2. renseignez `LLM_PROVIDER` (`huggingface`, `groq` ou `mistral`), la clé correspondante (`HUGGINGFACEHUB_API_TOKEN`, `GROQ_API_KEY` ou `MISTRAL_API_KEY`) et `LLM_MODEL` ;
+2. renseignez `LLM_PROVIDER` (`huggingface`, `groq` ou `mistral`) et la clé correspondante (`HUGGINGFACEHUB_API_TOKEN`, `GROQ_API_KEY` ou `MISTRAL_API_KEY`) ;
 3. lancez `python run.py --live "Quelle catégorie rapporte le plus de chiffre d'affaires ?"`.
 
-Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Le modèle choisi **doit gérer l'appel d'outils**. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
+Les offres gratuites ont des **limites de requêtes** : si vous en atteignez une, l'agent s'arrête proprement (`stopped = "llm_error"`) au lieu de planter ; attendez un peu et relancez. Chaque fournisseur a un **modèle par défaut** (`mistral-large-latest`, `deepseek-ai/DeepSeek-R1`, `llama-3.1-8b-instant`), modifiable avec `MISTRAL_MODEL`, `HUGGINGFACE_MODEL` ou `GROQ_MODEL`. Le modèle **doit gérer l'appel d'outils** : les modèles « raisonneurs » comme DeepSeek-R1 y sont parfois peu fiables, et un petit modèle (8 milliards de paramètres) se trompe plus souvent sur les enchaînements. Comparer les modèles avec `python run.py --eval` est précisément l'intérêt du jeu d'évaluation. Le fichier `.env` n'est jamais versionné ; ne mettez jamais une clé ailleurs. Un vrai modèle est non déterministe : il peut répondre autrement que le scénario, c'est précisément ce que le budget d'étapes, les garde-fous et l'évaluation sont là pour encadrer.
 
 ## Par où commencer la lecture
 

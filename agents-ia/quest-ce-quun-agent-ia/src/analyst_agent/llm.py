@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import urllib.request
 from typing import Any, Callable
 
@@ -42,11 +43,18 @@ class ScriptedLLM:
 
 
 # Les trois fournisseurs utilisés ici ont une offre gratuite et exposent une API compatible « chat completions » avec appel d'outils.
+# Pour chacun : l'adresse de l'API, la variable de la clé, la variable du modèle et le modèle par défaut.
 PROVIDERS = {
-    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN"},
-    "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY"},
-    "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY"},
+    "huggingface": {"base_url": "https://router.huggingface.co/v1", "key_env": "HUGGINGFACEHUB_API_TOKEN",
+                    "model_env": "HUGGINGFACE_MODEL", "default_model": "deepseek-ai/DeepSeek-R1"},
+    "groq": {"base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
+             "model_env": "GROQ_MODEL", "default_model": "llama-3.1-8b-instant"},
+    "mistral": {"base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY",
+                "model_env": "MISTRAL_MODEL", "default_model": "mistral-large-latest"},
 }
+
+# Certains modèles « raisonneurs » (DeepSeek-R1…) écrivent leur réflexion entre <think> et </think> : on la retire.
+THINK = re.compile(r"<think>.*?</think>", re.DOTALL)
 
 
 class OpenAICompatibleLLM:
@@ -55,7 +63,8 @@ class OpenAICompatibleLLM:
     Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
       LLM_PROVIDER = huggingface | groq | mistral
       HUGGINGFACEHUB_API_TOKEN, GROQ_API_KEY ou MISTRAL_API_KEY = votre clé
-      LLM_MODEL = identifiant du modèle (il doit gérer l'appel d'outils)
+      HUGGINGFACE_MODEL, GROQ_MODEL ou MISTRAL_MODEL = identifiant du modèle (facultatif : un défaut existe)
+    Le modèle doit gérer l'appel d'outils (function calling).
     """
 
     def __init__(self, provider: str | None = None, model: str | None = None, api_key: str | None = None):
@@ -66,11 +75,9 @@ class OpenAICompatibleLLM:
         conf = PROVIDERS[provider]
         self.base_url = conf["base_url"]
         self.api_key = api_key or os.environ.get(conf["key_env"], "")
-        self.model = model or os.environ.get("LLM_MODEL", "")
+        self.model = model or os.environ.get(conf["model_env"]) or conf["default_model"]
         if not self.api_key:
             raise RuntimeError(f"clé absente : renseignez {conf['key_env']} dans le fichier .env")
-        if not self.model:
-            raise RuntimeError("modèle absent : renseignez LLM_MODEL dans le fichier .env")
 
     def _messages(self, history: list[dict[str, Any]]) -> list[dict[str, Any]]:
         messages: list[dict[str, Any]] = [{"role": "system", "content": SYSTEM_PROMPT}]
@@ -106,4 +113,4 @@ class OpenAICompatibleLLM:
         if calls:  # on traite un appel d'outil à la fois, pour garder la boucle lisible
             fn = calls[0]["function"]
             return {"type": "tool", "tool": fn["name"], "arguments": json.loads(fn["arguments"] or "{}")}
-        return {"type": "final", "content": message.get("content") or ""}
+        return {"type": "final", "content": THINK.sub("", message.get("content") or "").strip()}
