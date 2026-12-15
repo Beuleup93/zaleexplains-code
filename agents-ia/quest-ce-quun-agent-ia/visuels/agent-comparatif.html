@@ -1,0 +1,46 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:1200px;background:#07090d;color:#eef1f7;font-family:"Segoe UI",Inter,Arial,sans-serif;padding:70px 72px;display:flex;flex-direction:column}
+.kick{color:#b6ff5c;font-weight:700;letter-spacing:.12em;font-size:24px;text-transform:uppercase}
+h1{font-size:68px;line-height:1.08;margin:16px 0 14px;font-weight:800;letter-spacing:-.02em}
+.sub{color:#9ba3b6;font-size:28px;margin-bottom:44px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;flex:1}
+.col{background:#0d1017;border:1.5px solid #212733;border-radius:26px;padding:34px 30px;display:flex;flex-direction:column}
+.col.agent{border-color:#b6ff5c;background:#11151d}
+.ico{font-size:50px;margin-bottom:14px}
+h2{font-size:42px;font-weight:800;margin-bottom:8px}
+.agent h2{color:#b6ff5c}
+.def{color:#9ba3b6;font-size:25px;line-height:1.35;margin-bottom:30px;min-height:104px}
+.row{border-top:1.5px solid #212733;padding:18px 0;min-height:128px}.row:last-child{min-height:0}
+.q{color:#9ba3b6;font-size:20px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.a{font-size:27px;font-weight:600;line-height:1.25}
+.no{color:#9ba3b6}.yes{color:#b6ff5c}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:34px;font-size:26px;color:#9ba3b6}
+.brand b{color:#eef1f7;font-weight:800}.brand span{color:#b6ff5c;font-weight:800}
+</style>
+<body>
+<div class="kick">Agents IA</div>
+<h1>Chatbot, workflow, agent :<br>quelle différence ?</h1>
+<div class="sub">Ce qui change : qui décide de la prochaine étape.</div>
+<div class="cols">
+ <div class="col"><div class="ico">💬</div><h2>Chatbot</h2>
+  <div class="def">Répond à une question, sans agir sur le monde.</div>
+  <div class="row"><div class="q">Qui décide ?</div><div class="a">Le modèle, pour une seule réponse</div></div>
+  <div class="row"><div class="q">Utilise des outils ?</div><div class="a no">Non</div></div>
+  <div class="row"><div class="q">Se corrige ?</div><div class="a no">Non</div></div>
+ </div>
+ <div class="col"><div class="ico">🔀</div><h2>Workflow</h2>
+  <div class="def">Suit un chemin écrit à l'avance : étape 1, 2, 3.</div>
+  <div class="row"><div class="q">Qui décide ?</div><div class="a">Le développeur, à l'avance</div></div>
+  <div class="row"><div class="q">Utilise des outils ?</div><div class="a yes">Oui, ordre fixe</div></div>
+  <div class="row"><div class="q">Se corrige ?</div><div class="a no">Peu</div></div>
+ </div>
+ <div class="col agent"><div class="ico">🤖</div><h2>Agent</h2>
+  <div class="def">Choisit lui-même la prochaine étape, jusqu'à la réponse.</div>
+  <div class="row"><div class="q">Qui décide ?</div><div class="a">Le modèle, à chaque étape</div></div>
+  <div class="row"><div class="q">Utilise des outils ?</div><div class="a yes">Oui, à son choix</div></div>
+  <div class="row"><div class="q">Se corrige ?</div><div class="a yes">Oui</div></div>
+ </div>
+</div>
+<div class="foot"><div>Plus d'autonomie, donc des <b style="color:#eef1f7">garde-fous</b> indispensables.</div><div class="brand"><b>Zale</b><span>Explains</span></div></div>
+</body></html>
