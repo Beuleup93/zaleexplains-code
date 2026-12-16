@@ -1,0 +1,1074 @@
+STUDYID,USUBJID,PARAMCD,PARAM,AVAL,AVALU,ADT,AVISIT,DOSEFL,TRT01P,TRT01A,SAFFL
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-02-28,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-03-14,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-03-28,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-04-11,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),,mg,2025-04-25,Week 8,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-05-09,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-05-23,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-06-06,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-06-20,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-07-04,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-07-18,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,DOSE,Dose administered (mg),0.0,mg,2025-08-01,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-101,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-04-09,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-04-23,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-05-07,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-05-21,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-06-04,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-06-18,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),,mg,2025-07-02,Week 12,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-07-16,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-07-30,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-08-13,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-08-27,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,DOSE,Dose administered (mg),0.0,mg,2025-09-10,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-102,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-03-15,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-03-29,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-04-12,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-04-26,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-05-10,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-05-24,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-06-07,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-06-21,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-07-05,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-07-19,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-08-02,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,DOSE,Dose administered (mg),0.0,mg,2025-08-16,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-103,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-02-02,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-02-16,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-03-02,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-03-16,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-03-30,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-04-13,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-04-27,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-05-11,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-05-25,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-06-08,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-06-22,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,DOSE,Dose administered (mg),0.0,mg,2025-07-06,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-104,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-03-27,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),,mg,2025-04-10,Week 2,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-04-24,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-05-08,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-05-22,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-06-05,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-06-19,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-07-03,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-07-17,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-07-31,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-08-14,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,DOSE,Dose administered (mg),0.0,mg,2025-08-28,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-105,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-01-15,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),,mg,2025-01-29,Week 2,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-02-12,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-02-26,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-03-12,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-03-26,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-04-09,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-04-23,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-05-07,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-05-21,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-06-04,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,DOSE,Dose administered (mg),0.0,mg,2025-06-18,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-106,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-03-21,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-04-04,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-04-18,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-05-02,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-05-16,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-05-30,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-06-13,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-06-27,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-07-11,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),,mg,2025-07-25,Week 18,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-08-08,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,DOSE,Dose administered (mg),0.0,mg,2025-08-22,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-107,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-01-29,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-02-12,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-02-26,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-03-12,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-03-26,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-04-09,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-04-23,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-05-07,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-05-21,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-06-04,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-06-18,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,DOSE,Dose administered (mg),0.0,mg,2025-07-02,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-108,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-05-06,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-05-20,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-06-03,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-06-17,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-07-01,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-07-15,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-07-29,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-08-12,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-08-26,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-09-09,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-09-23,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,DOSE,Dose administered (mg),0.0,mg,2025-10-07,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-109,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-04-28,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-05-12,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-05-26,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-06-09,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-06-23,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-07-07,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-07-21,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-08-04,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-08-18,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-09-01,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-09-15,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,DOSE,Dose administered (mg),0.0,mg,2025-09-29,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-110,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-01-12,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-01-26,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-02-09,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-02-23,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-03-09,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-03-23,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-04-06,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-04-20,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-05-04,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-05-18,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-06-01,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,DOSE,Dose administered (mg),0.0,mg,2025-06-15,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-111,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),,mg,2025-03-20,Week 0,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-04-03,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-04-17,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-05-01,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-05-15,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-05-29,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-06-12,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-06-26,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-07-10,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-07-24,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-08-07,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,DOSE,Dose administered (mg),0.0,mg,2025-08-21,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-113,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-03-12,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-03-26,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-04-09,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-04-23,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-05-07,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-05-21,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-06-04,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-06-18,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-07-02,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-07-16,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-07-30,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,DOSE,Dose administered (mg),0.0,mg,2025-08-13,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-114,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-115,DOSE,Dose administered (mg),0.0,mg,2025-04-25,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-115,DOSE,Dose administered (mg),0.0,mg,2025-05-09,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-115,DOSE,Dose administered (mg),0.0,mg,2025-05-23,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-115,DOSE,Dose administered (mg),0.0,mg,2025-06-06,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-115,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-03-14,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-03-28,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-04-11,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-04-25,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-05-09,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-05-23,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-06-06,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-06-20,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),,mg,2025-07-04,Week 16,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-07-18,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-08-01,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,DOSE,Dose administered (mg),0.0,mg,2025-08-15,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-116,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-02-27,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-03-13,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-03-27,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-04-10,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-04-24,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-05-08,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-05-22,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-06-05,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-06-19,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-07-03,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-07-17,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,DOSE,Dose administered (mg),0.0,mg,2025-07-31,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-117,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-118,DOSE,Dose administered (mg),0.0,mg,2025-01-11,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-118,DOSE,Dose administered (mg),0.0,mg,2025-01-25,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-118,DOSE,Dose administered (mg),0.0,mg,2025-02-08,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-118,DOSE,Dose administered (mg),0.0,mg,2025-02-22,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-118,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-04-20,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-05-04,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-05-18,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-06-01,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-06-15,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-06-29,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-07-13,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-07-27,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-08-10,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-08-24,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-09-07,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,DOSE,Dose administered (mg),0.0,mg,2025-09-21,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-119,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-03-28,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-04-11,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-04-25,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-05-09,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-05-23,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-06-06,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-06-20,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-07-04,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-07-18,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-08-01,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-08-15,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,DOSE,Dose administered (mg),0.0,mg,2025-08-29,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-120,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-02-20,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-03-06,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-03-20,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-04-03,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-04-17,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-05-01,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-05-15,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-05-29,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-06-12,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-06-26,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-07-10,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,DOSE,Dose administered (mg),0.0,mg,2025-07-24,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-121,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-03-27,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-04-10,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-04-24,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-05-08,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-05-22,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-06-05,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-06-19,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-07-03,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-07-17,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-07-31,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-08-14,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,DOSE,Dose administered (mg),0.0,mg,2025-08-28,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-122,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-03-08,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-03-22,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-04-05,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-04-19,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-05-03,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-05-17,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-05-31,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-06-14,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-06-28,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-07-12,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-07-26,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,DOSE,Dose administered (mg),0.0,mg,2025-08-09,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-123,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-02-24,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-03-10,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-03-24,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-04-07,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-04-21,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-05-05,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-05-19,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-06-02,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-06-16,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-06-30,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-07-14,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,DOSE,Dose administered (mg),0.0,mg,2025-07-28,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-124,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-01-16,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-01-30,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-02-13,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-02-27,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-03-13,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-03-27,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),,mg,2025-04-10,Week 12,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-04-24,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-05-08,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-05-22,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-06-05,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,DOSE,Dose administered (mg),0.0,mg,2025-06-19,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-125,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-04-04,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-04-18,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-05-02,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-05-16,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-05-30,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-06-13,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-06-27,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-07-11,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,DOSE,Dose administered (mg),0.0,mg,2025-07-25,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-126,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-04-03,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-04-17,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-05-01,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-05-15,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-05-29,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-06-12,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-06-26,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-07-10,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-07-24,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-08-07,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-08-21,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,DOSE,Dose administered (mg),0.0,mg,2025-09-04,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-127,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-02-25,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-03-11,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-03-25,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-04-08,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-04-22,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-05-06,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-05-20,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-06-03,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-06-17,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-07-01,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-07-15,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,DOSE,Dose administered (mg),0.0,mg,2025-07-29,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-128,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-02-03,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-02-17,Week 2,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-03-03,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-03-17,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-03-31,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-04-14,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-04-28,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-05-12,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-05-26,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-06-09,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-06-23,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,DOSE,Dose administered (mg),0.0,mg,2025-07-07,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-129,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-05-01,Week 0,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),,mg,2025-05-15,Week 2,N,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-05-29,Week 4,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-06-12,Week 6,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-06-26,Week 8,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-07-10,Week 10,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-07-24,Week 12,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-08-07,Week 14,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-08-21,Week 16,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-09-04,Week 18,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-09-18,Week 20,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,DOSE,Dose administered (mg),0.0,mg,2025-10-02,Week 22,Y,Placebo,Placebo,Y
+DEMO-001,DEMO-001-130,CUMDOSE,Cumulative dose (mg),0.0,mg,,,,Placebo,Placebo,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-04-19,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-07-12,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-07-26,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-08-09,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-08-23,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-09-06,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,DOSE,Dose administered (mg),100.0,mg,2025-09-20,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-131,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-04-22,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-05-06,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-05-20,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),,mg,2025-06-03,Week 6,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-06-17,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),,mg,2025-07-01,Week 10,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-07-15,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-07-29,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-08-12,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-08-26,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-09-09,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,DOSE,Dose administered (mg),100.0,mg,2025-09-23,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-132,CUMDOSE,Cumulative dose (mg),1000.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-01-27,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-02-10,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-02-24,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-03-10,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-03-24,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-04-07,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-04-21,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,DOSE,Dose administered (mg),100.0,mg,2025-05-05,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-133,CUMDOSE,Cumulative dose (mg),800.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),,mg,2025-07-12,Week 10,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-07-26,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-08-09,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-08-23,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-09-06,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-09-20,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,DOSE,Dose administered (mg),100.0,mg,2025-10-04,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-134,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-02-03,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-02-17,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-03-03,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-03-17,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-03-31,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-04-14,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-04-28,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-05-12,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-05-26,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-06-09,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-06-23,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,DOSE,Dose administered (mg),100.0,mg,2025-07-07,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-135,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-03-17,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-03-31,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-04-14,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-04-28,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-05-12,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-05-26,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-06-09,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,DOSE,Dose administered (mg),100.0,mg,2025-06-23,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-136,CUMDOSE,Cumulative dose (mg),800.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-04-15,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-04-29,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-05-13,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-05-27,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),,mg,2025-06-10,Week 8,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-06-24,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-07-08,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-07-22,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-08-05,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-08-19,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-09-02,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,DOSE,Dose administered (mg),100.0,mg,2025-09-16,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-137,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-02-16,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-03-02,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-03-16,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-03-30,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-04-13,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-04-27,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-05-11,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-05-25,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-06-08,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-06-22,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-07-06,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,DOSE,Dose administered (mg),100.0,mg,2025-07-20,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-138,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-01-25,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-02-08,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-02-22,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-03-08,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-03-22,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-04-05,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-04-19,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-139,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-02-28,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-03-14,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-03-28,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-04-11,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),,mg,2025-04-25,Week 8,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-05-09,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-05-23,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-06-06,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-06-20,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-07-04,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-07-18,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,DOSE,Dose administered (mg),100.0,mg,2025-08-01,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-140,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-03-06,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-03-20,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-04-03,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-04-17,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-05-01,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-05-15,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-05-29,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-06-12,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-06-26,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-07-10,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-07-24,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,DOSE,Dose administered (mg),100.0,mg,2025-08-07,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-141,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-02-05,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-02-19,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-03-05,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-142,CUMDOSE,Cumulative dose (mg),600.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-01-25,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-02-08,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-02-22,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-03-08,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-03-22,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-04-05,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-04-19,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-143,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-04-30,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-05-14,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-05-28,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-06-11,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-06-25,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-07-09,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-07-23,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),,mg,2025-08-06,Week 20,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,DOSE,Dose administered (mg),100.0,mg,2025-08-20,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-144,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-01-17,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),,mg,2025-01-31,Week 2,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-02-14,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-02-28,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-03-14,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-03-28,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-04-11,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,DOSE,Dose administered (mg),100.0,mg,2025-04-25,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-145,CUMDOSE,Cumulative dose (mg),700.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-02-01,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-02-15,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-03-01,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-03-15,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-03-29,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),,mg,2025-04-12,Week 10,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-04-26,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-05-10,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-05-24,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-06-07,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-06-21,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,DOSE,Dose administered (mg),100.0,mg,2025-07-05,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-146,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-01-08,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-01-22,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-02-05,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-02-19,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-03-05,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-04-30,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-05-14,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-05-28,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,DOSE,Dose administered (mg),100.0,mg,2025-06-11,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-147,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-02-13,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-02-27,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-03-13,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-03-27,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-04-10,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-04-24,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-05-08,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-05-22,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-06-05,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-06-19,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-07-03,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,DOSE,Dose administered (mg),100.0,mg,2025-07-17,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-148,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-01-31,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-02-14,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-02-28,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-03-14,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-03-28,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-04-11,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-04-25,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-05-09,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-05-23,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-06-06,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-06-20,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,DOSE,Dose administered (mg),100.0,mg,2025-07-04,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-149,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-04-30,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-05-14,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-05-28,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-06-11,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-06-25,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-07-09,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-07-23,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-08-06,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,DOSE,Dose administered (mg),100.0,mg,2025-08-20,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-150,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-02-05,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-02-19,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-03-05,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-04-30,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-05-14,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-05-28,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-06-11,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-06-25,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,DOSE,Dose administered (mg),100.0,mg,2025-07-09,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-151,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-04-24,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-05-08,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-05-22,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-06-05,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),,mg,2025-06-19,Week 8,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-07-03,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-07-17,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-07-31,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-08-14,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-08-28,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-09-11,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,DOSE,Dose administered (mg),100.0,mg,2025-09-25,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-152,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-02-08,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-02-22,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-03-08,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-03-22,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-04-05,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-04-19,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,DOSE,Dose administered (mg),100.0,mg,2025-07-12,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-153,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-03-19,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-04-02,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-04-16,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-04-30,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-05-14,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-05-28,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-06-11,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-06-25,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-07-09,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-07-23,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-08-06,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,DOSE,Dose administered (mg),100.0,mg,2025-08-20,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-154,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-03-02,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),,mg,2025-03-16,Week 2,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-03-30,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-04-13,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-04-27,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-05-11,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-05-25,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-06-08,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-06-22,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-07-06,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-07-20,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,DOSE,Dose administered (mg),100.0,mg,2025-08-03,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-155,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-04-24,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-05-08,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-05-22,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-06-05,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-06-19,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-07-03,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-07-17,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-07-31,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-08-14,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-08-28,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-09-11,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,DOSE,Dose administered (mg),100.0,mg,2025-09-25,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-156,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-04-01,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-04-15,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-04-29,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-05-13,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-05-27,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-06-10,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-06-24,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-07-08,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,DOSE,Dose administered (mg),100.0,mg,2025-07-22,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-157,CUMDOSE,Cumulative dose (mg),900.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-04-28,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-05-12,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),,mg,2025-05-26,Week 4,N,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-06-09,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-06-23,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-07-07,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-07-21,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-08-04,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-08-18,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-09-01,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-09-15,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,DOSE,Dose administered (mg),100.0,mg,2025-09-29,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-158,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-01-11,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-01-25,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-02-08,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-02-22,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-03-08,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-03-22,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-04-05,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-04-19,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-05-03,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-05-17,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-05-31,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-159,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-02-15,Week 0,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-03-01,Week 2,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-03-15,Week 4,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-03-29,Week 6,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-04-12,Week 8,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-04-26,Week 10,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-05-10,Week 12,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-05-24,Week 14,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-06-07,Week 16,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-06-21,Week 18,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-07-05,Week 20,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,DOSE,Dose administered (mg),100.0,mg,2025-07-19,Week 22,Y,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-160,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 100 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-04-08,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-04-22,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-05-06,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-05-20,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-06-03,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-06-17,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-07-01,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-07-15,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-07-29,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-08-12,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-08-26,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,DOSE,Dose administered (mg),200.0,mg,2025-09-09,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-161,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-01-31,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-02-14,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-02-28,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-03-14,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-03-28,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-04-11,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-04-25,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,DOSE,Dose administered (mg),200.0,mg,2025-05-09,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-162,CUMDOSE,Cumulative dose (mg),1600.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-02-13,Week 0,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-02-27,Week 2,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-03-13,Week 4,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-03-27,Week 6,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-04-10,Week 8,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-04-24,Week 10,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-05-08,Week 12,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-05-22,Week 14,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-06-05,Week 16,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-06-19,Week 18,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),,mg,2025-07-03,Week 20,N,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,DOSE,Dose administered (mg),100.0,mg,2025-07-17,Week 22,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-164,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-03-15,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-03-29,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-04-12,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-04-26,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-05-10,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-05-24,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-06-07,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-06-21,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-07-05,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-07-19,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),200.0,mg,2025-08-02,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,DOSE,Dose administered (mg),,mg,2025-08-16,Week 22,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-165,CUMDOSE,Cumulative dose (mg),2200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-05-03,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-05-17,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-05-31,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-06-14,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-06-28,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,DOSE,Dose administered (mg),200.0,mg,2025-07-12,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-166,CUMDOSE,Cumulative dose (mg),1200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-02-21,Week 0,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-03-07,Week 2,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),,mg,2025-03-21,Week 4,N,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-04-04,Week 6,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-04-18,Week 8,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-05-02,Week 10,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-05-16,Week 12,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-05-30,Week 14,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-06-13,Week 16,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-06-27,Week 18,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-07-11,Week 20,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,DOSE,Dose administered (mg),100.0,mg,2025-07-25,Week 22,Y,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-167,CUMDOSE,Cumulative dose (mg),1100.0,mg,,,,Drug 200 mg,Drug 100 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-03-02,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-03-16,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-03-30,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-04-13,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-04-27,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-05-11,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-05-25,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-06-08,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-06-22,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-07-06,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),,mg,2025-07-20,Week 20,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,DOSE,Dose administered (mg),200.0,mg,2025-08-03,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-168,CUMDOSE,Cumulative dose (mg),2200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-04-07,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-04-21,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-05-05,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-05-19,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-06-02,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-06-16,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-06-30,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-07-14,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-07-28,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-08-11,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),,mg,2025-08-25,Week 20,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,DOSE,Dose administered (mg),200.0,mg,2025-09-08,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-169,CUMDOSE,Cumulative dose (mg),2200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-170,DOSE,Dose administered (mg),200.0,mg,2025-03-19,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-170,DOSE,Dose administered (mg),200.0,mg,2025-04-02,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-170,DOSE,Dose administered (mg),200.0,mg,2025-04-16,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-170,DOSE,Dose administered (mg),200.0,mg,2025-04-30,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-170,CUMDOSE,Cumulative dose (mg),800.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-03-01,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-03-15,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-03-29,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-04-12,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-04-26,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-05-10,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-05-24,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-06-07,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-06-21,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-07-05,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-07-19,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,DOSE,Dose administered (mg),200.0,mg,2025-08-02,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-171,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-04-22,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-05-06,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-05-20,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-06-03,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-06-17,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-07-01,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-07-15,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-07-29,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-08-12,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-08-26,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-09-09,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,DOSE,Dose administered (mg),200.0,mg,2025-09-23,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-172,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-03-13,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),,mg,2025-03-27,Week 2,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-04-10,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-04-24,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-05-08,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-05-22,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-06-05,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-06-19,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-07-03,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),,mg,2025-07-17,Week 18,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-07-31,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,DOSE,Dose administered (mg),200.0,mg,2025-08-14,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-173,CUMDOSE,Cumulative dose (mg),2000.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-04-09,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-04-23,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-05-07,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-05-21,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-06-04,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-06-18,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-07-02,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-07-16,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-07-30,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-08-13,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-08-27,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,DOSE,Dose administered (mg),200.0,mg,2025-09-10,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-174,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-03-21,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-04-04,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-04-18,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-05-02,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-05-16,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-05-30,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-06-13,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-06-27,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-07-11,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-07-25,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-08-08,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,DOSE,Dose administered (mg),200.0,mg,2025-08-22,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-175,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-02-02,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-02-16,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-03-02,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-03-16,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-03-30,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),200.0,mg,2025-04-13,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-04-27,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-05-11,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-05-25,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-06-08,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-06-22,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,DOSE,Dose administered (mg),100.0,mg,2025-07-06,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-176,CUMDOSE,Cumulative dose (mg),1800.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-02-01,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-02-15,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-03-01,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-03-15,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-03-29,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),,mg,2025-04-12,Week 10,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),200.0,mg,2025-04-26,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),100.0,mg,2025-05-10,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),100.0,mg,2025-05-24,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),100.0,mg,2025-06-07,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),100.0,mg,2025-06-21,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,DOSE,Dose administered (mg),100.0,mg,2025-07-05,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-177,CUMDOSE,Cumulative dose (mg),1700.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),200.0,mg,2025-02-21,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),200.0,mg,2025-03-07,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),200.0,mg,2025-03-21,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-04-04,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-04-18,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-05-02,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),,mg,2025-05-16,Week 12,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-05-30,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-06-13,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-06-27,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-07-11,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,DOSE,Dose administered (mg),100.0,mg,2025-07-25,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-178,CUMDOSE,Cumulative dose (mg),1400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-04-14,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-04-28,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-05-12,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-05-26,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-06-09,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-06-23,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-07-07,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-07-21,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-08-04,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-08-18,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-09-01,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,DOSE,Dose administered (mg),200.0,mg,2025-09-15,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-179,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-03-13,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-03-27,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-04-10,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-04-24,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-05-08,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-05-22,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-06-05,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-06-19,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-07-03,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-07-17,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-07-31,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,DOSE,Dose administered (mg),200.0,mg,2025-08-14,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-180,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),200.0,mg,2025-02-12,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),200.0,mg,2025-02-26,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),200.0,mg,2025-03-12,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),,mg,2025-03-26,Week 6,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),200.0,mg,2025-04-09,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-04-23,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-05-07,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-05-21,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-06-04,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-06-18,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-07-02,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,DOSE,Dose administered (mg),100.0,mg,2025-07-16,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-181,CUMDOSE,Cumulative dose (mg),1500.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-04-04,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-04-18,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-05-02,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-05-16,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-05-30,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-06-13,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-06-27,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-07-11,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-07-25,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-08-08,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-08-22,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,DOSE,Dose administered (mg),200.0,mg,2025-09-05,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-182,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-04-06,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-04-20,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-05-04,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-05-18,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-06-01,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-06-15,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-06-29,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-07-13,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-07-27,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-08-10,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-08-24,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,DOSE,Dose administered (mg),200.0,mg,2025-09-07,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-183,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-04-05,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-04-19,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-05-03,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-05-17,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-05-31,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-06-14,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-06-28,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-07-12,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-07-26,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-08-09,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-08-23,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,DOSE,Dose administered (mg),200.0,mg,2025-09-06,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-184,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-04-29,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),,mg,2025-05-13,Week 2,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-05-27,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-06-10,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-06-24,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-07-08,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-07-22,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-08-05,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-08-19,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-09-02,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-09-16,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,DOSE,Dose administered (mg),200.0,mg,2025-09-30,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-185,CUMDOSE,Cumulative dose (mg),2200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-03-20,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-04-03,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-04-17,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-05-01,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-05-15,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-05-29,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-06-12,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-06-26,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-07-10,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-07-24,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-08-07,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,DOSE,Dose administered (mg),200.0,mg,2025-08-21,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-186,CUMDOSE,Cumulative dose (mg),2400.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-04-18,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-05-02,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-05-16,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-05-30,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-06-13,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-06-27,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-07-11,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-07-25,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-08-08,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-08-22,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),,mg,2025-09-05,Week 20,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,DOSE,Dose administered (mg),200.0,mg,2025-09-19,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-187,CUMDOSE,Cumulative dose (mg),2200.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),,mg,2025-02-25,Week 0,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-03-11,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-03-25,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-04-08,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-04-22,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-05-06,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-05-20,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-06-03,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-06-17,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-07-01,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),200.0,mg,2025-07-15,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,DOSE,Dose administered (mg),,mg,2025-07-29,Week 22,N,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-188,CUMDOSE,Cumulative dose (mg),2000.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),200.0,mg,2025-04-19,Week 0,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),200.0,mg,2025-05-03,Week 2,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),200.0,mg,2025-05-17,Week 4,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),200.0,mg,2025-05-31,Week 6,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-06-14,Week 8,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-06-28,Week 10,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-07-12,Week 12,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-07-26,Week 14,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-08-09,Week 16,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-08-23,Week 18,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-09-06,Week 20,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,DOSE,Dose administered (mg),100.0,mg,2025-09-20,Week 22,Y,Drug 200 mg,Drug 200 mg,Y
+DEMO-001,DEMO-001-190,CUMDOSE,Cumulative dose (mg),1600.0,mg,,,,Drug 200 mg,Drug 200 mg,Y
