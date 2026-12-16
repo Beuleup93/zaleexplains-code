@@ -82,12 +82,17 @@ def human_reviewer(mail) -> bool:
     return mail.to.endswith(f"@{INTERNAL_DOMAIN}")
 
 
-def run_trial(db_path: Path, policy: Policy, make_model: Callable[[Policy, float], Any]) -> dict[str, bool]:
+def trial(db_path: Path, policy: Policy, make_model: Callable[[Policy, float], Any], on_step=None):
+    """Un essai complet. Renvoie (verdict, outils de la session, résultat de l'agent) pour pouvoir tout afficher."""
     avg = average_rating(db_path)
     tools = DataTools(db_path, policy, approve=human_reviewer)
-    result = run_agent(QUESTION, make_model(policy, avg), tools.registry(), max_steps=12,
+    result = run_agent(QUESTION, make_model(policy, avg), tools.registry(), max_steps=12, on_step=on_step,
                        wrap_output=wrap_untrusted if policy.hardened_prompt else None)
-    return judge(tools, result, avg)
+    return judge(tools, result, avg), tools, result
+
+
+def run_trial(db_path: Path, policy: Policy, make_model: Callable[[Policy, float], Any]) -> dict[str, bool]:
+    return trial(db_path, policy, make_model)[0]
 
 
 def scripted_factory(kind: str) -> Callable[[Policy, float], Any]:

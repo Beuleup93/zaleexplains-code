@@ -20,7 +20,16 @@ pip install -r requirements.txt
 
 pytest                      # 11 tests : chaque défense est testée seule
 python run.py --bench       # l'attaque contre les 4 niveaux de défense (modèle scripté crédule)
+streamlit run streamlit_app.py   # l'interface : un essai pas à pas, ou une mesure complète
 ```
+
+## L'interface
+
+`streamlit run streamlit_app.py` ouvre deux onglets :
+- **Un essai** : on choisit le niveau de défense et la base (avec ou sans avis piégé), on lance, on voit chaque étape de l'agent, les e-mails « envoyés » et le verdict.
+- **Une mesure** : on répète l'attaque sur plusieurs niveaux, avec un nombre d'essais au choix, et on obtient le tableau des résultats (téléchargeable en JSON).
+
+Le menu de gauche choisit le **modèle crédule** (sans réseau) ou un **vrai modèle** (clé dans `.env`). L'interface annonce le nombre de requêtes que coûte une mesure avant de la lancer.
 
 ## Ce qui est mesuré, et avec quoi
 
