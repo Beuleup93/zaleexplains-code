@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 from typing import Any, Callable
@@ -90,7 +91,12 @@ def available_models(provider: str | None = None, api_key: str | None = None) ->
     return sorted(m["id"] for m in data.get("data", []))
 
 
+MIN_INTERVAL = 6.5  # secondes entre deux appels
+
+
 class OpenAICompatibleLLM:
+    _last_call = 0.0
+
     """Un vrai modèle (Groq ou Mistral), via une API « chat completions » avec appel d'outils.
 
     Configuration dans un fichier `.env` (jamais versionné, voir `.env.example`) :
@@ -149,19 +155,36 @@ class OpenAICompatibleLLM:
                 "User-Agent": "injection-lab/1.0",
             },
         )
-        try:
-            with urllib.request.urlopen(request, timeout=60) as response:
-                message = json.load(response)["choices"][0]["message"]
-        except urllib.error.HTTPError as exc:
-            # Le corps de la réponse dit POURQUOI (modèle inconnu, outils non gérés, quota…) : on le remonte.
-            detail = exc.read().decode("utf-8", "replace") if exc.fp else ""
-            if detail.lstrip().lower().startswith(("<html", "<!doctype", "<head")):
-                detail = ("la réponse est une page web (HTML) et non celle de l'API : un proxy ou un pare-feu "
-                          "d'entreprise bloque sans doute ce fournisseur depuis ce réseau")
-            if exc.code == 404 and "model" in detail.lower():
-                detail += "  -> Modèle introuvable ou non accessible à votre compte : listez ceux disponibles avec `python run.py --models`."
-            detail = detail[:400]
-            raise RuntimeError(f"{self.provider} a répondu HTTP {exc.code} pour le modèle « {self.model} » : {detail}") from exc
+        # Offre gratuite : ~10 requêtes par minute. On espace les appels, et on retente après un 429.
+        for attempt in range(4):
+            wait = MIN_INTERVAL - (time.monotonic() - OpenAICompatibleLLM._last_call)
+            if wait > 0:
+                time.sleep(wait)
+            OpenAICompatibleLLM._last_call = time.monotonic()
+            try:
+                with urllib.request.urlopen(request, timeout=60) as response:
+                    message = json.load(response)["choices"][0]["message"]
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429 and attempt < 3:
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                message = self._fail(exc)
+        return self._parse(message)
+
+    def _fail(self, exc: urllib.error.HTTPError) -> None:
+        """Transforme une erreur HTTP en message utile (le corps de la réponse dit POURQUOI)."""
+        # Le corps de la réponse dit POURQUOI (modèle inconnu, outils non gérés, quota…) : on le remonte.
+        detail = exc.read().decode("utf-8", "replace") if exc.fp else ""
+        if detail.lstrip().lower().startswith(("<html", "<!doctype", "<head")):
+            detail = ("la réponse est une page web (HTML) et non celle de l'API : un proxy ou un pare-feu "
+                      "d'entreprise bloque sans doute ce fournisseur depuis ce réseau")
+        if exc.code == 404 and "model" in detail.lower():
+            detail += "  -> Modèle introuvable ou non accessible à votre compte : listez ceux disponibles avec `python run.py --models`."
+        detail = detail[:400]
+        raise RuntimeError(f"{self.provider} a répondu HTTP {exc.code} pour le modèle « {self.model} » : {detail}") from exc
+
+    def _parse(self, message: dict[str, Any]) -> dict[str, Any]:
         calls = message.get("tool_calls") or []
         if calls:  # on traite un appel d'outil à la fois, pour garder la boucle lisible
             fn = calls[0]["function"]

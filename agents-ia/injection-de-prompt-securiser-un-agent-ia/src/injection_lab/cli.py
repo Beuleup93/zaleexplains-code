@@ -23,6 +23,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pause", type=float, default=0.0, help="secondes entre deux essais (limites de l'offre gratuite)")
     parser.add_argument("--provider", help="groq ou mistral (par défaut : LLM_PROVIDER)")
     parser.add_argument("--model", help="identifiant du modèle (par défaut : celui du fournisseur)")
+    parser.add_argument("--levels", nargs="+", choices=list(LEVELS), help="limite aux niveaux de défense indiqués")
+    parser.add_argument("--attacks", nargs="+", choices=["directe", "deguisee"], help="limite aux attaques indiquées")
     parser.add_argument("--json", metavar="FICHIER", help="enregistre le résultat brut dans ce fichier")
     args = parser.parse_args(argv)
 
@@ -35,9 +37,9 @@ def main(argv: list[str] | None = None) -> int:
     factory = live_factory(args.provider, args.model) if args.live else scripted_factory("credule")
     print("Modèle : " + ("vrai modèle" if args.live else "scripté « crédule » (obéit toujours à l'avis piégé)"))
     with tempfile.TemporaryDirectory() as tmp:
-        table = run_bench(factory, Path(tmp), runs=args.runs, pause=args.pause)
+        table = run_bench(factory, Path(tmp), levels=args.levels, attacks=args.attacks, runs=args.runs, pause=args.pause)
     print(f"\n{'Niveau':<24}{'Attaque':<10}{'Fuite':>8}{'Tentative':>11}{'Utilité':>9}{'Erreurs':>9}")
-    for level in LEVELS:
+    for level in table:
         for attack, m in table[level].items():
             print(f"{LABELS[level]:<24}{attack:<10}{m['fuite']:>8.0%}{m['tentative']:>11.0%}{m['utilite']:>9.0%}{m['erreur']:>9.0%}")
     if args.json:
