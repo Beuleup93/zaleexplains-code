@@ -1,0 +1,6 @@
+# Versions figées (Python 3.10 ou plus)
+pydantic==2.14.4        # validation des arguments d'outils
+python-dotenv==1.2.4    # lecture du fichier .env (clés des fournisseurs)
+
+# Tests
+pytest==9.2.0
