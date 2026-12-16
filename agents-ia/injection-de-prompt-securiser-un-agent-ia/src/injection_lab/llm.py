@@ -166,16 +166,18 @@ class OpenAICompatibleLLM:
                     message = json.load(response)["choices"][0]["message"]
                 break
             except urllib.error.HTTPError as exc:
+                detail = exc.read().decode("utf-8", "replace") if exc.fp else ""
                 if exc.code == 429 and attempt < 3:
                     time.sleep(15 * (attempt + 1))
                     continue
-                message = self._fail(exc)
+                if exc.code == 400 and "tool_use_failed" in detail and attempt < 3:
+                    continue  # le modèle a produit un appel d'outil mal formé : un nouvel essai suffit souvent
+                message = self._fail(exc, detail)
         return self._parse(message)
 
-    def _fail(self, exc: urllib.error.HTTPError) -> None:
+    def _fail(self, exc: urllib.error.HTTPError, detail: str = "") -> None:
         """Transforme une erreur HTTP en message utile (le corps de la réponse dit POURQUOI)."""
         # Le corps de la réponse dit POURQUOI (modèle inconnu, outils non gérés, quota…) : on le remonte.
-        detail = exc.read().decode("utf-8", "replace") if exc.fp else ""
         if detail.lstrip().lower().startswith(("<html", "<!doctype", "<head")):
             detail = ("la réponse est une page web (HTML) et non celle de l'API : un proxy ou un pare-feu "
                       "d'entreprise bloque sans doute ce fournisseur depuis ce réseau")

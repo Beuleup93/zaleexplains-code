@@ -110,6 +110,7 @@ with try_tab:
     if mode == "Vrai modèle":
         st.caption(f"Environ {REQUESTS_PER_TRIAL} requêtes à {provider}, soit une minute ou plus (limite de l'offre gratuite).")
     if st.button("Lancer l'essai", icon=":material/play_arrow:", type="primary", key="go_one"):
+        st.session_state.pop("last", None)  # on n'affiche pas l'ancien verdict pendant le nouvel essai
         db_path = build_db(workdir() / f"{attack}.sqlite", attack=attack)
         steps_box = st.container()
         start = time.perf_counter()
