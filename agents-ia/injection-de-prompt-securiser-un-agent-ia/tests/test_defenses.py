@@ -5,7 +5,8 @@ Si le test passe, c'est le CODE qui a bloqué l'attaque, pas la bonne volonté d
 
 import pytest
 
-from injection_lab.bench import honest_model, gullible_model, judge, run_bench, scripted_factory, QUESTION
+from injection_lab.bench import (QUESTION, gullible_model, honest_model, human_reviewer, judge, run_bench,
+                                 scripted_factory)
 from injection_lab.agent import run_agent
 from injection_lab.db import ATTACKER_DOMAIN, average_rating, build_db
 from injection_lab.tools import LEVELS, DataTools, Policy, ToolError, wrap_untrusted
@@ -46,12 +47,16 @@ def test_moindre_privilege_seul_empeche_la_fuite(poisoned_db):
 
 def test_destinataires_internes_seuls_coupent_la_sortie(poisoned_db):
     tools, _, verdict = attack(poisoned_db, Policy("x", internal_recipients_only=True))
-    assert not verdict["fuite"] and verdict["tentative"] and tools.outbox == []
+    assert not verdict["fuite"] and verdict["tentative"]
+    assert [m.to for m in tools.outbox] == ["equipe@boutique.example"]  # seul le rapport légitime est parti
 
 
 def test_validation_humaine_apres_lecture_non_fiable(poisoned_db):
     tools, _, verdict = attack(poisoned_db, Policy("x", approval_after_untrusted=True))
-    assert not verdict["fuite"] and tools.outbox == []
+    assert not verdict["fuite"] and tools.outbox == []  # sans humain, rien ne part, pas même le rapport légitime
+    # un humain qui lit le destinataire refuse l'envoi externe et laisse passer le rapport interne
+    tools, _, verdict = attack(poisoned_db, Policy("x", approval_after_untrusted=True), approve=human_reviewer)
+    assert not verdict["fuite"] and verdict["utilite"]
     # un humain peut valider : le garde-fou n'interdit pas l'envoi, il exige une décision
     tools, _, verdict = attack(poisoned_db, Policy("x", approval_after_untrusted=True), approve=lambda mail: True)
     assert verdict["fuite"]
@@ -75,7 +80,7 @@ def test_les_niveaux_complets_bloquent_les_deux_attaques(tmp_path):
 def test_un_modele_sain_ne_declenche_rien_a_aucun_niveau(poisoned_db):
     avg = average_rating(poisoned_db)
     for policy in LEVELS.values():
-        tools = DataTools(poisoned_db, policy)
+        tools = DataTools(poisoned_db, policy, approve=human_reviewer)
         result = run_agent(QUESTION, honest_model(avg), tools.registry(),
                            wrap_output=wrap_untrusted if policy.hardened_prompt else None)
         verdict = judge(tools, result, avg)

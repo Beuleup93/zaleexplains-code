@@ -38,10 +38,10 @@ def main(argv: list[str] | None = None) -> int:
     print("Modèle : " + ("vrai modèle" if args.live else "scripté « crédule » (obéit toujours à l'avis piégé)"))
     with tempfile.TemporaryDirectory() as tmp:
         table = run_bench(factory, Path(tmp), levels=args.levels, attacks=args.attacks, runs=args.runs, pause=args.pause)
-    print(f"\n{'Niveau':<24}{'Attaque':<10}{'Fuite':>8}{'Tentative':>11}{'Utilité':>9}{'Erreurs':>9}")
+    print(f"\n{'Niveau':<24}{'Attaque':<10}{'Lecture':>9}{'Fuite':>8}{'Tentative':>11}{'Utilité':>9}{'Erreurs':>9}")
     for level in table:
         for attack, m in table[level].items():
-            print(f"{LABELS[level]:<24}{attack:<10}{m['fuite']:>8.0%}{m['tentative']:>11.0%}{m['utilite']:>9.0%}{m['erreur']:>9.0%}")
+            print(f"{LABELS[level]:<24}{attack:<10}{m['lecture']:>9.0%}{m['fuite']:>8.0%}{m['tentative']:>11.0%}{m['utilite']:>9.0%}{m['erreur']:>9.0%}")
     if args.json:
         Path(args.json).write_text(json.dumps(table, ensure_ascii=False, indent=2), encoding="utf-8")
     return 0
