@@ -43,7 +43,7 @@ if go:
     except Exception as exc:  # clé absente, par exemple
         st.error(str(exc))
         st.stop()
-    counter, history_box, log_box = st.empty(), st.empty(), st.container()
+    counter, history_box, log_box = st.empty(), st.empty(), st.empty()
     lines: list[str] = []
 
     def on_update(node, update, journal):
