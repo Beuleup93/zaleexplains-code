@@ -11,14 +11,22 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
 BLUE, RED, GREY = "#2563eb", "#dc2626", "#6b7280"
 
 
+def figure_bytes(fig) -> bytes:
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", dpi=130)
+    plt.close(fig)
+    return buf.getvalue()
+
+
 def _png(fig) -> str:
     buf = io.BytesIO()
-    fig.savefig(buf, format="png", dpi=110, bbox_inches="tight")
+    fig.savefig(buf, format="png", dpi=110)
     plt.close(fig)
     return base64.b64encode(buf.getvalue()).decode()
 
@@ -38,6 +46,7 @@ def counter_fig(history: list[dict], first: int | None):
     ax.set_ylabel("tests en échec")
     ax.set_ylim(bottom=0)
     ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
     return fig
 
 
@@ -45,13 +54,17 @@ def distribution_fig(before: pd.DataFrame, after: pd.DataFrame | None):
     fig, axes = plt.subplots(1, 2, figsize=(7, 4))
     for ax, col, title in zip(axes, ["price_eur", "duration_min"], ["Prix (€)", "Durée (min)"]):
         b = pd.to_numeric(before[col], errors="coerce").dropna()
-        ax.hist(b.clip(upper=b.quantile(0.995)), bins=40, color=RED, alpha=0.5, label="avant")
-        if after is not None and col in after:
-            a = pd.to_numeric(after[col], errors="coerce").dropna()
-            ax.hist(a.clip(upper=b.quantile(0.995)), bins=40, color=BLUE, alpha=0.6, label="après")
+        a = pd.to_numeric(after[col], errors="coerce").dropna() if after is not None and col in after else None
+        lo = b.quantile(0.005)
+        hi = (a.quantile(0.999) if a is not None and len(a) else b.quantile(0.995))
+        bins = np.linspace(lo, hi, 41)  # mêmes classes pour « avant » et « après » : les hauteurs sont comparables
+        ax.hist(b.clip(lo, hi), bins=bins, color=RED, alpha=0.5, label="avant")
+        if a is not None:
+            ax.hist(a.clip(lo, hi), bins=bins, color=BLUE, alpha=0.6, label="après")
         ax.set_title(title)
         ax.legend()
         ax.spines[["top", "right"]].set_visible(False)
+    fig.tight_layout()
     return fig
 
 

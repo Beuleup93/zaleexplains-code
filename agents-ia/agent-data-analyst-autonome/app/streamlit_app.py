@@ -15,7 +15,7 @@ from data_agent.cli import DATA, SCENARIOS, make_llm  # noqa: E402
 from data_agent.corrupt import write_all  # noqa: E402
 from data_agent.evaluator import score  # noqa: E402
 from data_agent.graph import run_agent  # noqa: E402
-from data_agent.report import counter_fig, distribution_fig, initial_checks  # noqa: E402
+from data_agent.report import counter_fig, distribution_fig, figure_bytes, initial_checks  # noqa: E402
 
 st.set_page_config(page_title="Agent data analyst", layout="wide")
 st.title("Agent data analyst autonome")
@@ -111,10 +111,10 @@ if res:
     with tab_graph:
         left, right = st.columns(2)
         left.markdown("**Règles cassées à chaque essai**")
-        left.pyplot(counter_fig(history, start))
+        left.image(figure_bytes(counter_fig(history, start)))
         right.markdown("**Prix et durées, avant et après**")
         after = pd.read_csv(last_path) if last_path else None
-        right.pyplot(distribution_fig(pd.read_csv(DATA / "casse.csv"), after))
+        right.image(figure_bytes(distribution_fig(pd.read_csv(DATA / "casse.csv"), after)))
     with tab_code:
         st.code(state["code"], language="python", line_numbers=True)
     with tab_log:
