@@ -18,12 +18,12 @@ PROVIDERS = {
     "groq": {"url": "https://api.groq.com/openai/v1/chat/completions", "key": "GROQ_API_KEY",
              "model_env": "GROQ_MODEL", "default_model": "openai/gpt-oss-120b", "min_interval": 6.5},
     "openai": {"url": "https://api.openai.com/v1/chat/completions", "key": "OPENAI_API_KEY",
-               "model_env": "OPENAI_MODEL", "default_model": "gpt-4o-mini", "min_interval": 0.0},
+               "model_env": "OPENAI_MODEL", "default_model": "gpt-6-luna", "min_interval": 0.0},
 }
 
 # Dollars par million de jetons (entrée, sortie). À vérifier sur la page de tarifs du fournisseur : c'est une
 # estimation, modifiable avec les variables PRICE_IN_PER_M et PRICE_OUT_PER_M. Groq (offre gratuite) : 0.
-PRICES = {"gpt-4o-mini": (0.15, 0.60), "gpt-4.1-mini": (0.40, 1.60), "gpt-4.1": (2.00, 8.00), "gpt-4o": (2.50, 10.00)}
+PRICES = {"gpt-6-luna": (0.10, 0.50), "gpt-4o-mini": (0.15, 0.60), "gpt-4.1-mini": (0.40, 1.60), "gpt-4.1": (2.00, 8.00), "gpt-4o": (2.50, 10.00)}
 
 
 @dataclass
