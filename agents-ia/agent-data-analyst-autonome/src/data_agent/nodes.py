@@ -32,6 +32,7 @@ class State(TypedDict, total=False):
     status: str
     report_path: str
     summary_text: str
+    best: dict
 
 
 CONTRACT_TEXT = json.dumps(CONTRACT, ensure_ascii=False, indent=1)
@@ -80,14 +81,20 @@ def build_nodes(llm: LLM, journal: Journal, timeout: int = 30):
         i = state["iteration"] + 1
         parts = [f"Contrat :\n{CONTRACT_TEXT}", f"Mesures sur le fichier :\n{json.dumps(state['profile'], ensure_ascii=False)}",
                  f"Plan :\n{state['plan']}"]
-        if state.get("code"):
-            run, failures = state.get("run", {}), state.get("failures", [])
+        best = state.get("best")
+        if best:
+            # on repart de la MEILLEURE version, pas de la dernière : un essai raté ne doit pas faire perdre le terrain gagné
+            parts.append(f"Ta meilleure version jusqu'ici (essai {best['iteration']}, {best['checks']} test(s) en échec) :\n```python\n{best['code']}\n```")
+            parts.append("Il reste ces échecs à corriger sans casser le reste :\n" + json.dumps(best["failures"], ensure_ascii=False))
+            if state["iteration"] > best["iteration"]:
+                run = state["run"]
+                what = (f"a échoué à l'exécution ({run.get('kind')}) : {run.get('message')}" if not run.get("ok")
+                        else f"était moins bon ({state['history'][-1]['checks_failed']} test(s) en échec)")
+                parts.append(f"Ton essai suivant (essai {state['iteration']}) {what}. Ne répète pas cette erreur.")
+        elif state.get("code"):
+            run = state["run"]
             parts.append(f"Ton code précédent :\n```python\n{state['code']}\n```")
-            if not run.get("ok", True):
-                parts.append(f"Il a échoué à l'exécution ({run.get('kind')}) :\n{run.get('message')}")
-            else:
-                parts.append("Il s'exécute mais le validateur trouve ces échecs (corrige-les sans casser le reste) :\n"
-                             + json.dumps(failures, ensure_ascii=False))
+            parts.append(f"Il a échoué à l'exécution ({run.get('kind')}) :\n{run.get('message')}")
         text = call("coder", "coder", CODER_SYSTEM, "\n\n".join(parts))
         code = extract_code(text)
         journal.add("coder", f"tentative {i} : {len(code.splitlines())} lignes de code")
@@ -111,13 +118,22 @@ def build_nodes(llm: LLM, journal: Journal, timeout: int = 30):
         s = summary(failures)
         history.append({"iteration": state["iteration"], **s, "error": None})
         journal.add("validateur", f"tentative {state['iteration']} : {s['checks_failed']} test(s) en échec", failures=failures, **s)
+        best = state.get("best")
+        if best is None or s["checks_failed"] < best["checks"]:
+            best = {"iteration": state["iteration"], "checks": s["checks_failed"], "code": state["code"], "failures": failures,
+                    "output_path": run["output_path"]}
         if not failures:
-            return {"failures": failures, "history": history, "status": "succes", "final_csv": run["output_path"]}
-        return {"failures": failures, "history": history, "status": "continue"}
+            return {"failures": failures, "history": history, "status": "succes", "final_csv": run["output_path"], "best": best}
+        return {"failures": failures, "history": history, "status": "continue", "best": best}
 
     def reporter(state: State) -> State:
         from .report import build_report
         status = state["status"] if state["status"] == "succes" else "echec"
+        extra: dict[str, Any] = {}
+        best = state.get("best")
+        if status == "echec" and best:  # on présente la meilleure version obtenue, pas la dernière
+            extra = {"code": best["code"], "failures": best["failures"], "run": {"ok": True, "output_path": best["output_path"]}}
+            state = {**state, **extra}
         text = call("reporter", "reporter",
                     "Tu rédiges, en français et en 5 phrases maximum, le résumé d'un nettoyage de données pour un lecteur non "
                     "technique. Appuie-toi UNIQUEMENT sur les chiffres fournis ; si le statut est « echec », dis-le franchement "
@@ -126,6 +142,6 @@ def build_nodes(llm: LLM, journal: Journal, timeout: int = 30):
                                 "plan": state["plan"]}, ensure_ascii=False))
         path = build_report(state, status, text, journal, llm)
         journal.add("reporter", f"rapport écrit : {path.name}")
-        return {"status": status, "report_path": str(path), "summary_text": text}
+        return {"status": status, "report_path": str(path), "summary_text": text, **extra}
 
     return {"profiler": profiler, "planner": planner, "coder": coder, "sandbox": sandbox_node, "validateur": validator, "reporter": reporter}

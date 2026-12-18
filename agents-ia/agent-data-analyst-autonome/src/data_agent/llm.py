@@ -113,9 +113,11 @@ class ScriptedLLM:
         self.name = name
         self._codes = list(coder_codes)
         self.calls: list[str] = []
+        self.prompts: list[tuple[str, str]] = []
 
     def complete(self, role: str, system: str, user: str) -> Reply:
         self.calls.append(role)
+        self.prompts.append((role, user))
         if role == "coder":
             code = self._codes.pop(0) if len(self._codes) > 1 else self._codes[0]
             return Reply(f"```python\n{code}\n```", 0, 0, 0.0)

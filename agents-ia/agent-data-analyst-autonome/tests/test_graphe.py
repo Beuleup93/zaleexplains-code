@@ -43,3 +43,19 @@ def test_le_journal_est_ecrit(data):
 
 def test_extraction_du_code():
     assert extract_code("blabla\n```python\nx = 1\n```\nfin") == "x = 1"
+
+
+def test_apres_un_essai_rate_le_codeur_repart_de_la_meilleure_version(data):
+    folder, _ = data
+    llm = ScriptedLLM([reference.PARTIAL_2, reference.BROKEN, reference.REFERENCE])
+    state, _ = run_agent(llm, folder / "casse.csv", tempfile.mkdtemp())
+    third = [u for r, u in llm.prompts if r == "coder"][2]
+    assert "meilleure version" in third and ".abs()" in third and "colonne_qui_n_existe_pas" in third
+    assert state["status"] == "succes"
+
+
+def test_en_cas_d_echec_le_rapport_presente_la_meilleure_version(data):
+    state, _ = _run([reference.PARTIAL_2, reference.BROKEN], data)
+    assert state["status"] == "echec" and state["iteration"] == 5
+    assert ".abs()" in state["code"] and state["history"][-1]["error"] == "exception"
+    assert state["run"]["output_path"] and state["failures"]
