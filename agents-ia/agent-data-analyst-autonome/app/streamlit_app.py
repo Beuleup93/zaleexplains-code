@@ -81,7 +81,7 @@ if res:
 
     a, b, c, d = st.columns(4)
     a.metric("Règles cassées", f"{start} → {end}", help="Nombre de règles de qualité non respectées, au départ puis à la fin (le validateur).")
-    b.metric("Erreurs vraiment réparées", f"{sc['recovery']:.0%}" if sc else "—",
+    b.metric("Erreurs vraiment réparées", f"{sc['recovery']:.1%}" if sc else "—",
              help="Part des erreurs injectées remises à leur vraie valeur (le score, qui connaît le fichier d'origine).")
     c.metric("Lignes perdues", sc["rows_lost"] if sc else "—", help="Trajets du fichier d'origine absents du résultat.")
     d.metric("Coût", "n/a" if totals["cost_usd"] is None else f"{totals['cost_usd']:.4f} $",

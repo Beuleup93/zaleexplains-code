@@ -137,7 +137,7 @@ def build_nodes(llm: LLM, journal: Journal, timeout: int = 30):
         text = call("reporter", "reporter",
                     "Tu rédiges, en français et en 5 phrases maximum, le résumé d'un nettoyage de données pour un lecteur non "
                     "technique. Appuie-toi UNIQUEMENT sur les chiffres fournis ; si le statut est « echec », dis-le franchement "
-                    "et liste ce qui reste cassé.",
+                    "et liste ce qui reste cassé. Dans l'historique, « checks_failed » est le nombre de règles encore non respectées et « rows_affected » le nombre de lignes qui violent encore une règle : ce ne sont PAS des lignes modifiées.",
                     json.dumps({"statut": status, "historique": state["history"], "echecs_restants": state["failures"],
                                 "plan": state["plan"]}, ensure_ascii=False))
         path = build_report(state, status, text, journal, llm)

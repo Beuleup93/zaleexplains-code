@@ -26,7 +26,7 @@ def _png(fig) -> str:
 def counter_fig(history: list[dict], first: int | None):
     labels = ["départ"] + [f"essai {h['iteration']}" for h in history]
     values = [first] + [h["checks_failed"] for h in history]
-    fig, ax = plt.subplots(figsize=(6, 3))
+    fig, ax = plt.subplots(figsize=(7, 4))
     xs = range(len(values))
     ax.plot([x for x, v in zip(xs, values) if v is not None], [v for v in values if v is not None], color=BLUE, marker="o")
     for x, v in zip(xs, values):
@@ -42,7 +42,7 @@ def counter_fig(history: list[dict], first: int | None):
 
 
 def distribution_fig(before: pd.DataFrame, after: pd.DataFrame | None):
-    fig, axes = plt.subplots(1, 2, figsize=(8, 3))
+    fig, axes = plt.subplots(1, 2, figsize=(7, 4))
     for ax, col, title in zip(axes, ["price_eur", "duration_min"], ["Prix (€)", "Durée (min)"]):
         b = pd.to_numeric(before[col], errors="coerce").dropna()
         ax.hist(b.clip(upper=b.quantile(0.995)), bins=40, color=RED, alpha=0.5, label="avant")
