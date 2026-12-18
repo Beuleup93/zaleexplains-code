@@ -1,0 +1,8 @@
+# Construit l'image du bac à sable : `docker compose build sandbox`
+# Ensuite : SANDBOX=docker python -m data_agent run --provider scripted
+services:
+  sandbox:
+    image: data-agent-sandbox
+    build:
+      context: .
+      dockerfile: Dockerfile.sandbox

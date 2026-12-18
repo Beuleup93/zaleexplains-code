@@ -79,7 +79,8 @@ def check_code(code: str) -> list[str]:
 
 
 def docker_command(workdir: Path, image: str = "data-agent-sandbox") -> list[str]:
-    return ["docker", "run", "--rm", "--network", "none", "--memory", "512m", "--cpus", "1", "-v", f"{workdir.resolve()}:/work",
+    return ["docker", "run", "--rm", "--network", "none", "--memory", "512m", "--cpus", "1", "--pids-limit", "128",
+            "--cap-drop", "ALL", "--security-opt", "no-new-privileges", "--read-only", "--tmpfs", "/tmp", "-v", f"{workdir.resolve()}:/work",
             "-w", "/work", image, "python", "-I", "runner.py"]
 
 

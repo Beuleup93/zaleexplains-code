@@ -1,0 +1,6 @@
+# Image minimale du bac à sable : pandas et numpy, un utilisateur sans droits, aucun accès réseau (voir docker_command).
+FROM python:3.12-slim
+RUN pip install --no-cache-dir pandas==3.1.2 numpy==2.5.5 \
+ && useradd --no-create-home --shell /usr/sbin/nologin sandbox
+USER sandbox
+WORKDIR /work
