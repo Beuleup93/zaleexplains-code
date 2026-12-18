@@ -32,7 +32,9 @@ with st.sidebar:
 if not (DATA / "casse.csv").exists():
     write_all(DATA)
 st.subheader("Le fichier de départ")
-st.dataframe(pd.read_csv(DATA / "casse.csv", dtype=str).head(8), width="stretch")
+start_df = pd.read_csv(DATA / "casse.csv", dtype=str)
+st.caption(f"{len(start_df):,} lignes, {start_df.shape[1]} colonnes : faites défiler pour tout voir.".replace(",", " "))
+st.dataframe(start_df, height=320, width="stretch")
 
 if go:
     class Args:
