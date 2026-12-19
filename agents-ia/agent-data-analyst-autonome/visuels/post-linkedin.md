@@ -8,7 +8,7 @@ Vidéo principale : `agent-data-demo.mp4` (1 min 05, sans son, piste audio silen
 
 J'avoue, ces temps-ci je suis vraiment à fond sur l'IA agentique. Elle me fascine : un programme qui décide de ses étapes, essaie, se trompe et se corrige tout seul.
 
-Alors j'ai voulu voir ça de près. J'ai demandé à un agent de nettoyer un fichier plein d'erreurs : dates en trois formats, prix négatifs, doublons, catégories mal écrites.
+Alors cette fois-ci, j'ai voulu confier à un agent une vraie corvée de data : nettoyer un fichier plein d'erreurs. Dates en trois formats, prix négatifs, doublons, catégories mal écrites.
 
 Il écrit du code, le fait tourner dans un bac à sable, et recommence tant qu'un validateur trouve des règles cassées. Ici : 10 règles cassées, puis 0.
 
