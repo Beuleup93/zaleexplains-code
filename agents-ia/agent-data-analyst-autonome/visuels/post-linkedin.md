@@ -6,7 +6,9 @@ Vidéo principale : `agent-data-demo.mp4` (1 min 05, sans son, piste audio silen
 
 ## Texte du post (version recommandée)
 
-J'ai demandé à un agent IA de nettoyer un fichier plein d'erreurs : dates en trois formats, prix négatifs, doublons, catégories mal écrites.
+J'avoue, ces temps-ci je suis vraiment à fond sur l'IA agentique. Elle me fascine : un programme qui décide de ses étapes, essaie, se trompe et se corrige tout seul.
+
+Alors j'ai voulu voir ça de près. J'ai demandé à un agent de nettoyer un fichier plein d'erreurs : dates en trois formats, prix négatifs, doublons, catégories mal écrites.
 
 Il écrit du code, le fait tourner dans un bac à sable, et recommence tant qu'un validateur trouve des règles cassées. Ici : 10 règles cassées, puis 0.
 
@@ -21,6 +23,11 @@ Leçon : le contrôleur qui juge le travail ne doit pas être le modèle, et un 
 Le circuit, le code et les mesures sont dans l'article, lien en commentaire.
 
 #IA #AgentsIA #DataQuality #Python
+
+## Autres accroches possibles (à la place du premier paragraphe)
+
+- "J'avoue, ces temps-ci je suis à fond sur les agents IA. Plus j'en construis, plus je vois ce qui les rend fiables, et ce n'est pas le modèle."
+- "Ces temps-ci, je passe mes soirées sur l'IA agentique. Cette semaine : un agent qui répare un fichier cassé, et ce que ça m'a appris sur la confiance qu'on peut lui faire."
 
 ## Variante courte
 
