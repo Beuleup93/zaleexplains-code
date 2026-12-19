@@ -1,0 +1,807 @@
+{
+  "summary": {
+    "modele": "groq:openai/gpt-oss-120b",
+    "runs": 10,
+    "succes": 9,
+    "iterations_moyennes": 2.2,
+    "recuperation_moyenne": 0.9396,
+    "lignes_perdues_total": 90,
+    "cellules_saines_alterees_total": 2945,
+    "cout_total_usd": 0.0,
+    "jetons": 193917
+  },
+  "runs": [
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 9891,
+        "recovery": 0.9753,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3267
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4650
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 450
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 198
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 50,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 11355,
+        "tokens_out": 6248,
+        "calls": 5,
+        "cost_usd": 0.0,
+        "seconds": 85.1
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_l2wpc1vv\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10027,
+        "recovery": 0.9888,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6778,
+        "tokens_out": 5295,
+        "calls": 4,
+        "cost_usd": 0.0,
+        "seconds": 70.9
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_jwj6uisn\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 1,
+          "rows_affected": 1640,
+          "error": null
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10102,
+        "recovery": 0.9962,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 1
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 11434,
+        "tokens_out": 6910,
+        "calls": 5,
+        "cost_usd": 0.0,
+        "seconds": 125.5
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_mb504r6n\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 4,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 1,
+          "rows_affected": 1699,
+          "error": null
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 1,
+          "rows_affected": 644,
+          "error": null
+        },
+        {
+          "iteration": 3,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 4,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 8392,
+        "recovery": 0.8275,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 1666
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 19293,
+        "tokens_out": 10027,
+        "calls": 7,
+        "cost_usd": 0.0,
+        "seconds": 138.3
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_tpzy764x\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10027,
+        "recovery": 0.9888,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 623,
+        "degradation": 623
+      },
+      "totals": {
+        "tokens_in": 6761,
+        "tokens_out": 4280,
+        "calls": 4,
+        "cost_usd": 0.0,
+        "seconds": 54.6
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_vjp9s1_b\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "echec",
+      "iterations": 5,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 2,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 3,
+          "checks_failed": 2,
+          "rows_affected": 5619,
+          "error": null
+        },
+        {
+          "iteration": 4,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 5,
+          "checks_failed": 1,
+          "rows_affected": 5000,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 6726,
+        "recovery": 0.6632,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 0
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 1699,
+        "degradation": 1699
+      },
+      "totals": {
+        "tokens_in": 24732,
+        "tokens_out": 14711,
+        "calls": 8,
+        "cost_usd": 0.0,
+        "seconds": 225.5
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_le47u683\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 3,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 1,
+          "rows_affected": 1640,
+          "error": null
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 1,
+          "rows_affected": 1640,
+          "error": null
+        },
+        {
+          "iteration": 3,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10027,
+        "recovery": 0.9888,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 14500,
+        "tokens_out": 8335,
+        "calls": 6,
+        "cost_usd": 0.0,
+        "seconds": 116.1
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_qlw9pl8r\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 1,
+          "rows_affected": 1669,
+          "error": null
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10027,
+        "recovery": 0.9888,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 1
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 623,
+        "degradation": 623
+      },
+      "totals": {
+        "tokens_in": 11993,
+        "tokens_out": 7480,
+        "calls": 5,
+        "cost_usd": 0.0,
+        "seconds": 100.8
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_g_q8spf_\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10033,
+        "recovery": 0.9894,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3274
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4660
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 199
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 40,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 7218,
+        "tokens_out": 4887,
+        "calls": 4,
+        "cost_usd": 0.0,
+        "seconds": 78.6
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_nlk3e5c4\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10029,
+        "recovery": 0.989,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 3
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 7125,
+        "tokens_out": 4555,
+        "calls": 4,
+        "cost_usd": 0.0,
+        "seconds": 70.7
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_4vbrq1cw\\rapport.html",
+      "model": "groq:openai/gpt-oss-120b"
+    }
+  ]
+}

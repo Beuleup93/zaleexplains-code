@@ -1,0 +1,21 @@
+essai 1/10 : succes en 1 itération(s), récupération 100.0%
+essai 2/10 : succes en 2 itération(s), récupération 100.0%
+essai 3/10 : succes en 1 itération(s), récupération 99.9%
+essai 4/10 : succes en 1 itération(s), récupération 99.3%
+essai 5/10 : succes en 1 itération(s), récupération 87.7%
+essai 6/10 : succes en 2 itération(s), récupération 83.8%
+essai 7/10 : succes en 1 itération(s), récupération 98.8%
+essai 8/10 : succes en 1 itération(s), récupération 87.8%
+essai 9/10 : succes en 1 itération(s), récupération 99.6%
+essai 10/10 : succes en 2 itération(s), récupération 100.0%
+{
+  "modele": "openai:gpt-6-luna",
+  "runs": 10,
+  "succes": 10,
+  "iterations_moyennes": 1.3,
+  "recuperation_moyenne": 0.9568,
+  "lignes_perdues_total": 0,
+  "cellules_saines_alterees_total": 1246,
+  "cout_total_usd": 0.0404,
+  "jetons": 140500
+}

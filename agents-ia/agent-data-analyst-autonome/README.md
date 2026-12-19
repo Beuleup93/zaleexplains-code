@@ -61,9 +61,22 @@ exécutée sur la machine de développement (Docker absent) : elle est fournie m
 
 ## Résultats mesurés
 
-À compléter avec les exécutions réelles (voir `resultats-bench.json`). Le circuit, lui, est vérifié sans modèle : avec du
-code écrit à la main, le compteur d'échecs passe de 10 à 6, 4, puis 0 ; une version incomplète s'arrête honnêtement après
-5 essais ; une version tricheuse est rejetée.
+Dix runs par modèle, même fichier, cinq essais maximum (`resultats/bench-groq.json`, `resultats/bench-luna.json`).
+
+| | Groq `gpt-oss-120b` | OpenAI `gpt-6-luna` |
+|---|---|---|
+| Runs à 0 règle cassée | 9 / 10 | 10 / 10 |
+| Essais (moyenne) | 2,2 | 1,3 |
+| Erreurs réparées, moyenne / pire run | 94,0 % / 66,3 % | 95,7 % / 83,8 % |
+| Lignes perdues (total) | 90 | 0 |
+| Cases saines modifiées (total) | 2 945 | 1 246 |
+| Coût estimé (total) | 0 $ | 0,04 $ |
+
+À retenir : « zéro règle cassée » n'est pas « fichier juste ». Quatre runs ont passé toutes les règles avec plus de 10 % d'erreurs
+restantes, surtout des dates `JJ/MM/AAAA` mal interprétées. Dans quatre runs, 623 dates déjà correctes ont été inversées.
+Le détail et les limites sont dans l'article du blog. Le circuit, lui, est aussi vérifié sans modèle : avec du code écrit à
+la main, le compteur passe de 10 à 6, 4, puis 0 ; une version incomplète s'arrête honnêtement après 5 essais ; une version
+tricheuse est rejetée.
 
 ## Limites
 

@@ -1,0 +1,753 @@
+{
+  "summary": {
+    "modele": "openai:gpt-6-luna",
+    "runs": 10,
+    "succes": 10,
+    "iterations_moyennes": 1.3,
+    "recuperation_moyenne": 0.9568,
+    "lignes_perdues_total": 0,
+    "cellules_saines_alterees_total": 1246,
+    "cout_total_usd": 0.0404,
+    "jetons": 140500
+  },
+  "runs": [
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10141,
+        "recovery": 1.0,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6320,
+        "tokens_out": 6007,
+        "calls": 4,
+        "cost_usd": 0.003635,
+        "seconds": 48.7
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_tc3o3nco\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 1,
+          "rows_affected": 300,
+          "error": null
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10141,
+        "recovery": 1.0,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 10220,
+        "tokens_out": 7759,
+        "calls": 5,
+        "cost_usd": 0.004901,
+        "seconds": 59.8
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_zj2p4by9\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10126,
+        "recovery": 0.9985,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 25
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6426,
+        "tokens_out": 5965,
+        "calls": 4,
+        "cost_usd": 0.003625,
+        "seconds": 46.9
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_xaip0j3u\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10069,
+        "recovery": 0.9929,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 3
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 623,
+        "degradation": 623
+      },
+      "totals": {
+        "tokens_in": 6151,
+        "tokens_out": 4930,
+        "calls": 4,
+        "cost_usd": 0.00308,
+        "seconds": 39.9
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_k88au4w9\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 8890,
+        "recovery": 0.8766,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 2065
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 25
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6154,
+        "tokens_out": 5920,
+        "calls": 4,
+        "cost_usd": 0.003576,
+        "seconds": 62.2
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_ian43rn2\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "timeout"
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 8502,
+        "recovery": 0.8384,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 1662
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 10217,
+        "tokens_out": 9331,
+        "calls": 5,
+        "cost_usd": 0.005688,
+        "seconds": 99.1
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_fbathu7a\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10014,
+        "recovery": 0.9875,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3174
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6195,
+        "tokens_out": 6326,
+        "calls": 4,
+        "cost_usd": 0.003783,
+        "seconds": 47.8
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent___j6htlu\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 8905,
+        "recovery": 0.8781,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 2065
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 6251,
+        "tokens_out": 6018,
+        "calls": 4,
+        "cost_usd": 0.003634,
+        "seconds": 50.6
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_lxb3wd1c\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 1,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10101,
+        "recovery": 0.9961,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 0
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 623,
+        "degradation": 623
+      },
+      "totals": {
+        "tokens_in": 6044,
+        "tokens_out": 5149,
+        "calls": 4,
+        "cost_usd": 0.003178,
+        "seconds": 41.7
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_svmemwca\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    },
+    {
+      "status": "succes",
+      "iterations": 2,
+      "history": [
+        {
+          "iteration": 1,
+          "checks_failed": null,
+          "rows_affected": null,
+          "error": "exception"
+        },
+        {
+          "iteration": 2,
+          "checks_failed": 0,
+          "rows_affected": 0,
+          "error": null
+        }
+      ],
+      "score": {
+        "defects_total": 10141,
+        "defects_corrected": 10141,
+        "recovery": 1.0,
+        "by_type": {
+          "dates_formats_melanges:trip_date": {
+            "total": 3301,
+            "corrected": 3301
+          },
+          "prix_negatifs:price_eur": {
+            "total": 75,
+            "corrected": 75
+          },
+          "prix_nuls:price_eur": {
+            "total": 25,
+            "corrected": 25
+          },
+          "valeurs_aberrantes:duration_min": {
+            "total": 40,
+            "corrected": 40
+          },
+          "valeurs_manquantes:rider_age": {
+            "total": 400,
+            "corrected": 400
+          },
+          "valeurs_manquantes:distance_km": {
+            "total": 300,
+            "corrected": 300
+          },
+          "nombre_en_texte:distance_km": {
+            "total": 4700,
+            "corrected": 4700
+          },
+          "categories_incoherentes:station": {
+            "total": 600,
+            "corrected": 600
+          },
+          "categories_incoherentes:user_type": {
+            "total": 500,
+            "corrected": 500
+          },
+          "doublons_exacts:*": {
+            "total": 200,
+            "corrected": 200
+          }
+        },
+        "healthy_rows_removed": 0,
+        "rows_lost": 0,
+        "healthy_cells_altered": 0,
+        "degradation": 0
+      },
+      "totals": {
+        "tokens_in": 10757,
+        "tokens_out": 8360,
+        "calls": 5,
+        "cost_usd": 0.005256,
+        "seconds": 61.6
+      },
+      "report": "C:\\Users\\U1088453\\AppData\\Local\\Temp\\data_agent_yhf3bahg\\rapport.html",
+      "model": "openai:gpt-6-luna"
+    }
+  ]
+}

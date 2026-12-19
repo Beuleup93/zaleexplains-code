@@ -1,0 +1,21 @@
+essai 1/10 : succes en 2 itération(s), récupération 97.5%
+essai 2/10 : succes en 1 itération(s), récupération 98.9%
+essai 3/10 : succes en 2 itération(s), récupération 99.6%
+essai 4/10 : succes en 4 itération(s), récupération 82.8%
+essai 5/10 : succes en 1 itération(s), récupération 98.9%
+essai 6/10 : echec en 5 itération(s), récupération 66.3%
+essai 7/10 : succes en 3 itération(s), récupération 98.9%
+essai 8/10 : succes en 2 itération(s), récupération 98.9%
+essai 9/10 : succes en 1 itération(s), récupération 98.9%
+essai 10/10 : succes en 1 itération(s), récupération 98.9%
+{
+  "modele": "groq:openai/gpt-oss-120b",
+  "runs": 10,
+  "succes": 9,
+  "iterations_moyennes": 2.2,
+  "recuperation_moyenne": 0.9396,
+  "lignes_perdues_total": 90,
+  "cellules_saines_alterees_total": 2945,
+  "cout_total_usd": 0.0,
+  "jetons": 193917
+}
