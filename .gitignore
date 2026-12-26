@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .env
 data/
+
+# Guides personnels (Word/PDF), non publiés
+agents-ia/*/docs/guide-*
