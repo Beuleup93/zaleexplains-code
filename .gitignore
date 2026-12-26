@@ -7,3 +7,12 @@ data/
 
 # Guides personnels (Word/PDF), non publiés
 agents-ia/*/docs/guide-*
+
+# Vidéos et visuels lourds (générés localement)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.wav
+*.mp3
